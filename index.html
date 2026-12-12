@@ -1,0 +1,509 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>간사이 3박 4일 여행 가이드</title>
+<meta name="claude:search" content="오사카·교토·나라 3박 4일 가족 여행을 위한 개인 여행 가이드 웹페이지. 항공권 모양의 첫 화면, 기차 노선도처럼 고르는 날짜별 일정, 날짜별 현금·카드 경비 계산기, 준비물 체크리스트, 현지 유의사항을 아래 탭으로 오가며 본다. 남색과 주홍색의 승차권·탑승권 스타일 트래블 플래너.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Do+Hyeon&display=swap" rel="stylesheet">
+<link href="https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/static/pretendard.css" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#eef1f6,#0c1426);--paper:light-dark(#ffffff,#16213a);--ink:light-dark(#14203a,#eaf0fb);--mut:light-dark(#5e6880,#9eabc6);--line:light-dark(#dde3ee,#263454);--ai:#1d3566;--ai2:light-dark(#1d3566,#7fa2e8);--shu:#e2461f;--yuzu:#f5b91e;--yuzus:light-dark(#fff4d4,#3a3010);--d:"Do Hyeon",sans-serif}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Pretendard,system-ui,sans-serif;overflow-x:clip;padding-bottom:84px;-webkit-font-smoothing:antialiased}
+h1,h2,h3{font-family:var(--d);font-weight:400;line-height:1.1;margin:0}
+.w{max-width:720px;margin:0 auto;padding:0 16px}
+button,input{font:inherit;color:inherit}
+:focus-visible{outline:3px solid var(--yuzu);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.top{background:var(--ai);padding:22px 0 28px;color:#fff}
+.hi{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-bottom:16px}
+.hi h1{font-size:22px}
+.dd{font-family:var(--d);font-size:18px;background:var(--yuzu);color:#14203a;border-radius:8px;padding:3px 10px}
+.tk{background:var(--paper);color:var(--ink);border-radius:18px;position:relative;overflow:hidden}
+.tk .a{padding:18px 20px 16px}
+.rt{display:grid;grid-template-columns:1fr auto 1fr;align-items:end;gap:8px}
+.rt div:last-child{text-align:right}
+.rt small{display:block;color:var(--mut);font-size:13px}
+.rt b{font-family:var(--d);font-weight:400;font-size:clamp(40px,12vw,58px);line-height:1;color:var(--ai2)}
+.rt svg{width:44px;height:44px;margin-bottom:6px}
+.rt span{display:block;font-size:14px;font-weight:600}
+.perf{height:0;border-top:2px dashed var(--line);margin:0 14px;position:relative}
+.perf::before,.perf::after{content:"";position:absolute;top:-12px;width:22px;height:22px;border-radius:50%;background:var(--ai)}
+.perf::before{left:-26px}.perf::after{right:-26px}
+.tk .b{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));padding:12px 20px 16px;gap:8px}
+.gd{flex-basis:100%;color:#fff;font-weight:800;font-size:15px;text-decoration:none;border-top:1px solid rgba(255,255,255,.35);padding-top:8px;margin-top:4px}
+.meet{background:var(--shu);color:#fff;padding:12px 20px;display:flex;flex-wrap:wrap;gap:4px 12px;align-items:baseline}.meet b{font-family:var(--d);font-weight:400;font-size:20px}.meet span{font-size:14px}
+.tk .b small{display:block;color:var(--mut);font-size:13px}.tk .b b{font-size:15px}
+</style>
+<header class="top"><div class="w">
+<div class="hi"><h1>준서·서현 가족 간사이 여행</h1><span class="dd" id="dday"></span></div>
+<div class="tk">
+<div class="a"><div class="rt">
+<div><small>12월 20일 일요일</small><b>ICN</b><span>인천 14:50</span></div>
+<svg viewBox="0 0 24 24" fill="#e2461f" aria-hidden="true"><path d="M21 16v-2l-8-5V3.5a1.5 1.5 0 0 0-3 0V9l-8 5v2l8-2.5V19l-2 1.5V22l3.5-1 3.5 1v-1.5L13 19v-5.5z"/></svg>
+<div><small>진에어 LJ355 직항</small><b>KIX</b><span>간사이 16:35</span></div>
+</div></div>
+<div class="perf"></div>
+<div class="b">
+<div><small>인원</small><b>4명</b></div>
+<div><small>객실</small><b>트윈룸 2개</b></div>
+<div><small>귀국</small><b>12/23 19:45</b></div>
+</div>
+<div class="meet"><b>11:50 미팅</b><span>인천공항 제2터미널 3층 출국장 · 출발 2~3일 전 인솔자가 카톡·전화로 연락해요</span><a class="gd" href="tel:01062298199">인솔가이드 김경미 · 010-6229-8199</a></div>
+</div>
+</div></header>
+
+<style>
+section{display:none;padding:22px 0 30px}section.on{display:block}
+.st{font-size:30px;margin-bottom:4px}
+.lead{color:var(--mut);margin:0 0 18px;font-size:15px}
+.note{font-size:13px;color:var(--mut)}
+</style>
+<main class="w">
+
+<style>
+.line{position:relative;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));margin:6px 0 22px}
+.line::before{content:"";position:absolute;left:12.5%;right:12.5%;top:21px;height:6px;border-radius:3px;background:var(--ai2);opacity:.9}
+.stop{position:relative;border:0;background:none;padding:0;cursor:pointer;display:flex;flex-direction:column;align-items:center;gap:6px;min-height:44px;text-align:center}
+.stop i{width:30px;height:30px;margin-top:9px;border-radius:50%;background:var(--paper);border:6px solid var(--ai2);transition:transform .2s}
+.stop b{font-family:var(--d);font-weight:400;font-size:17px;line-height:1.1}
+.stop small{font-size:12px;color:var(--mut);line-height:1.2}
+.stop[aria-pressed=true] i{border-color:var(--shu);background:var(--shu);transform:scale(1.25)}
+.stop[aria-pressed=true] b{color:var(--shu)}
+.fc{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 12px;margin-top:14px;background:var(--ai);color:#fff;border-radius:12px;padding:12px 14px}
+.fc span{flex-basis:100%;font-size:13px;color:#c9d4ee}.fc b{font-family:var(--d);font-weight:400;font-size:28px;line-height:1.1}.fc i{font-style:normal;font-weight:700;color:var(--yuzu)}.fc small{flex-basis:100%;font-size:12px;color:#c9d4ee}
+.fc.none b,.fc.none i{opacity:.6}
+.day{background:var(--paper);border-radius:18px;padding:20px}
+.day h3{font-size:26px}
+.day .sub{color:var(--mut);font-size:14px;margin:4px 0 0}
+.tl{list-style:none;margin:18px 0 6px;padding:0}
+.tl li{display:grid;grid-template-columns:52px minmax(0,1fr) auto;align-items:start;gap:10px;padding:10px 0;border-top:1px solid var(--line)}
+.tl em{font-style:normal;font-family:var(--d);font-size:17px;color:var(--shu)}
+.tl b{display:block;font-weight:700}.tl span{font-size:14px;color:var(--mut)}
+.kv{display:grid;margin-top:10px}
+.kv div{display:grid;grid-template-columns:70px minmax(0,1fr);gap:10px;padding:8px 0;border-top:1px solid var(--line);font-size:15px}
+.kv dt{color:var(--mut)}.kv dd{margin:0;font-weight:600}
+.tip{background:var(--yuzus);border-radius:12px;padding:12px 14px;margin-top:14px;font-size:15px}
+.tip a{color:var(--ink);font-weight:700}
+.tip b{font-family:var(--d);font-weight:400;font-size:17px;margin-right:6px}
+</style>
+<section id="plan" class="on">
+<h2 class="st">날짜별 일정</h2>
+<p class="lead">정류장을 누르면 그날 일정이 나와요.</p>
+<div class="line" id="line"></div>
+<div class="day" id="day"></div>
+<p class="note" style="margin-top:10px">항공·현지 교통 사정에 따라 일정이 바뀔 수 있어요.</p>
+</section>
+
+<style>
+.sum{background:var(--ai);color:#fff;border-radius:18px;padding:20px}
+.sum .big small{color:#b8c6e6;font-size:14px}
+.sum .big b{display:block;font-family:var(--d);font-weight:400;font-size:clamp(44px,13vw,64px);line-height:1}
+.sum .big span{font-size:15px;color:#d7e0f3}
+.split{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-top:16px}
+.split div{border-radius:12px;padding:12px 14px}
+.split .c{background:var(--yuzu);color:#14203a}.split .k{background:rgba(255,255,255,.12)}
+.split small{display:block;font-size:13px;opacity:.85}
+.split b{font-family:var(--d);font-weight:400;font-size:28px;line-height:1.15}
+.ctl{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin:14px 0 6px}
+.ctl label{font-size:12px;color:var(--mut);display:flex;flex-direction:column;gap:4px}
+.ctl input{min-height:46px;border:1px solid var(--line);border-radius:10px;background:var(--paper);padding:0 10px;font-size:17px;font-weight:700;width:100%}
+.rc{background:var(--paper);border-radius:18px;padding:6px 18px 10px;margin-top:16px}
+.rh{display:flex;justify-content:space-between;align-items:baseline;gap:8px;flex-wrap:wrap;padding:12px 0 10px;border-bottom:2px dashed var(--line)}
+.rh h3{font-size:22px}.rh small{display:block;font-size:13px;color:var(--mut)}
+.rh .t{text-align:right}.rh .t b{font-family:var(--d);font-weight:400;font-size:22px;color:var(--shu)}.rh .t span{display:block;font-size:13px;color:var(--mut)}
+.inc{font-size:14px;color:var(--mut);padding:10px 0 2px}
+.it{display:grid;grid-template-columns:minmax(0,1fr) 92px;gap:10px;align-items:center;padding:10px 0;border-top:1px solid var(--line)}
+.it:first-of-type{border-top:0}
+.it b{font-weight:700;font-size:15px}.it span{display:block;font-size:13px;color:var(--mut)}
+.pill{display:inline-block;font-size:12px;font-weight:700;border-radius:6px;padding:1px 6px;margin-left:6px;vertical-align:2px}
+.pill.cash{background:var(--yuzu);color:#14203a}.pill.card{background:var(--ai2);color:var(--paper)}
+.yen{position:relative}.yen::before{content:"¥";position:absolute;left:9px;top:50%;transform:translateY(-50%);color:var(--mut);font-size:14px}
+.yen input{width:100%;min-height:44px;border:1px solid var(--line);border-radius:10px;background:var(--bg);padding:0 8px 0 22px;text-align:right;font-size:16px;font-weight:600}
+.paid{display:grid;gap:0;background:var(--paper);border-radius:18px;padding:4px 18px;margin-top:10px}
+.paid div{display:flex;justify-content:space-between;gap:12px;padding:12px 0;border-top:1px solid var(--line);font-size:15px}
+.paid div:first-child{border-top:0}.paid b{text-align:right}
+.h2b{font-size:24px;margin-top:30px}
+</style>
+<section id="money">
+<h2 class="st">현지에서 쓸 돈</h2>
+<p class="lead">4명 기준 예상치예요. 금액을 고치면 바로 다시 계산돼요.</p>
+<div class="sum">
+<div class="big"><small>현지 경비 합계</small><b id="tY">¥0</b><span id="tW">약 0원</span></div>
+<div class="split">
+<div class="c"><small>엔화 현금으로 챙기기</small><b id="tC">¥0</b><small>여유분 30% 포함</small></div>
+<div class="k"><small>카드로 쓸 돈</small><b id="tK">¥0</b><small>쓰던 신용카드로 OK</small></div>
+</div>
+</div>
+<div class="ctl">
+<label for="ppl">인원<input id="ppl" type="number" min="1" max="20" value="4" inputmode="numeric"></label>
+<label for="rate">100엔당 원<input id="rate" type="number" min="500" max="1500" value="850" inputmode="numeric"></label>
+<label for="shop">1인 쇼핑(엔)<input id="shop" type="number" min="0" step="1000" value="0" inputmode="numeric"></label>
+</div>
+<p class="note">칸에 적힌 금액은 1인 기준이고, 날짜별 합계에는 인원수가 곱해져요. 환율 850원은 최근 시세 참고값이에요.</p>
+<div id="rows"></div>
+
+<h3 class="h2b">이미 낸 돈</h3>
+<div class="paid">
+<div><span>상품가 4명</span><b>4,199,600원</b></div>
+<div><span>포함</span><b>항공 · 호텔 3박 · 버스 · 특식 3번 · 입장료 · 보험 · 가는 길 가이드 동행</b></div>
+<div><span>유니버설 스튜디오 입장권</span><b>포함 ✓</b></div>
+</div>
+
+<h3 class="h2b">결제 수단</h3>
+<div class="paid" id="pay"></div>
+</section>
+
+<style>
+.memo{display:block;background:var(--paper);border-radius:14px;padding:10px 14px;margin:10px 0 14px;border:2px solid var(--yuzu)}
+.memo span{display:block;font-size:13px;font-weight:800;color:var(--mut);margin-bottom:2px}
+.memo textarea{display:block;width:100%;height:3.3em;min-height:3.3em;resize:none;overflow-y:auto;border:0;background:none;font:16px/1.6 inherit;font-family:inherit;color:var(--ink);padding:0}
+.memo textarea:focus{outline:none}.memo:focus-within{border-color:var(--shu)}
+.prog{display:flex;align-items:center;gap:14px;background:var(--paper);border-radius:18px;padding:16px 18px}
+.prog .bar{flex:1;height:12px;background:var(--line);border-radius:6px;overflow:hidden}.prog i{display:block;height:100%;background:var(--shu);transition:width .3s}
+.prog b{font-family:var(--d);font-weight:400;font-size:24px;white-space:nowrap}
+.sub{display:flex;gap:8px;overflow-x:auto;margin:16px 0 0;padding-bottom:2px}
+.sub button{flex:none;min-height:44px;border:1px solid var(--line);background:var(--paper);border-radius:99px;padding:0 16px;font-weight:700;font-size:15px;cursor:pointer;display:flex;align-items:center;gap:6px}
+.sub button small{font-weight:600;font-size:12px;color:var(--mut)}
+.sub button.done{background:light-dark(#e3f4de,#173a1f);border-color:#2f8a4a;color:light-dark(#2f7a1f,#9be08a)}.sub button.done small{color:inherit}
+.sub button.done[aria-selected=true]{background:#2f8a4a;border-color:#2f8a4a;color:#fff}
+.sub button[aria-selected=true]{background:var(--ai);border-color:var(--ai);color:#fff}.sub button[aria-selected=true] small{color:#c9d4ee}
+.grp{background:var(--paper);border-radius:18px;padding:4px 18px;margin-top:12px;display:none}.grp.on{display:block}
+.grp h3{font-size:20px;padding:14px 0 6px}
+.ckr{display:flex;flex-wrap:wrap;align-items:center;gap:0 10px;border-top:1px solid var(--line)}.ckr .ck{flex:1;border-top:0}
+.how{flex-basis:100%;margin:-4px 0 12px 34px}.how>div b{display:block;margin:16px 0 6px;padding-left:10px;border-left:4px solid var(--ai2);color:var(--ai2);font-size:15px;font-weight:800;line-height:1.3}
+.how>div b:first-child,.how>div .ip>b:first-child{margin-top:2px}
+.how>div b:nth-of-type(3n+2){border-color:var(--shu);color:var(--shu)}
+.how>div b:nth-of-type(3n+3){border-color:#2f8a4a;color:#2f8a4a}
+.how li b{display:inline!important;margin:0!important;padding:0!important;border:0!important;color:var(--ink)!important}
+.how ol{list-style:none;padding:0!important;margin:4px 0 4px!important;counter-reset:n}
+.how li{counter-increment:n;position:relative;padding:7px 0 7px 32px;border-top:1px dashed var(--line)}.how li:first-child{border-top:0}
+.how li::before{content:counter(n);position:absolute;left:0;top:8px;width:22px;height:22px;border-radius:50%;background:var(--ai2);color:var(--paper);font-size:12px;font-weight:800;display:grid;place-items:center}
+.how mark{background:var(--yuzus);color:inherit;font-weight:700;padding:0 3px;border-radius:4px}
+.how mark.no{background:#fde3dc;color:#c2341a}
+.must{display:block;font-style:normal;margin-top:6px;background:#fde3dc;color:#c2341a;border-left:4px solid var(--shu);border-radius:6px;padding:6px 10px;font-size:14px;font-weight:800}
+:root[data-theme=dark] .must{background:#4a1d14;color:#ffb4a3}@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .must{background:#4a1d14;color:#ffb4a3}}
+.how summary{cursor:pointer;color:var(--ai2);font-weight:700;font-size:14px;min-height:36px;display:flex;align-items:center}.hls{display:flex;flex-wrap:wrap;gap:6px;margin:6px 0 4px}.hl{display:inline-flex;align-items:center;min-height:40px;padding:0 12px;border-radius:10px;background:var(--ai2);color:var(--paper)!important;font-weight:700;font-size:13px;text-decoration:none}
+.how>div{background:var(--bg);border-radius:12px;padding:12px 14px;font-size:14px}.itabs{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:10px}.itabs button{min-height:40px;border:1px solid var(--line);background:var(--paper);border-radius:99px;padding:0 14px;font-weight:700;font-size:13px;cursor:pointer}.itabs button[aria-selected=true]{background:var(--shu);border-color:var(--shu);color:#fff}.ip{display:none}.ip.on{display:block}
+
+.go{flex:none;display:inline-flex;align-items:center;min-height:40px;padding:0 14px;border-radius:10px;background:var(--ai2);color:var(--paper);font-weight:700;font-size:14px;text-decoration:none}
+.ck{display:flex;gap:12px;align-items:flex-start;padding:11px 0;border-top:1px solid var(--line);cursor:pointer;min-height:44px}
+.ck input{width:22px;height:22px;margin:1px 0 0;accent-color:var(--shu);flex:none}
+.ck b{display:block;font-weight:600;font-size:15px}.ck span{font-size:13px;color:var(--mut)}
+.ck:has(input:checked) b{text-decoration:line-through;color:var(--mut)}
+.reset{margin-top:14px;min-height:44px;border:1px solid var(--line);background:var(--paper);border-radius:10px;padding:0 16px;cursor:pointer}
+</style>
+<section id="pack">
+<h2 class="st">준비물</h2>
+<label class="memo" for="memo"><span>메모</span><textarea id="memo" rows="2" placeholder="따로 챙길 것, 할 일 등을 적어 두세요"></textarea></label>
+
+<div class="sub" id="sub" role="tablist"></div>
+<div id="list"></div>
+<button class="reset" id="reset">체크 모두 해제</button>
+</section>
+
+<style>
+.lk{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+.lk a{display:flex;flex-direction:column;gap:8px;background:var(--ai);color:#fff;border-radius:16px;padding:14px;text-decoration:none;min-height:104px}
+.lk a:hover{background:#25427d}
+.lk svg{width:28px;height:28px;fill:none;stroke:var(--yuzu);stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.lk b{font-size:15px;line-height:1.3}.lk span{font-size:12px;color:#c9d4ee;line-height:1.35}
+.fcl{display:grid;gap:6px;margin-top:6px}.fcl div{display:grid;grid-template-columns:minmax(0,1fr) auto auto;gap:10px;align-items:baseline;background:var(--bg);border-radius:10px;padding:10px 12px}.fcl span{font-size:14px;font-weight:600}.fcl b{font-family:var(--d);font-weight:400;font-size:20px}.fcl i{font-style:normal;font-size:13px;color:var(--mut);font-weight:700}.fcl .hot{box-shadow:inset 0 0 0 2px var(--shu)}.fcl .hot span::after{content:" · 가장 춥게 느껴지는 날";color:var(--shu);font-size:12px}
+.tiles{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin-top:6px}
+.tile{background:var(--bg);border-radius:14px;padding:14px;display:flex;flex-direction:column;gap:2px}
+.tile svg{width:30px;height:30px;fill:none;stroke:var(--shu);stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;margin-bottom:6px}
+.tile small{font-size:13px;color:var(--mut);font-weight:600}.tile b{font-family:var(--d);font-weight:400;font-size:26px;line-height:1.1;color:var(--ai2)}.tile span{font-size:12.5px;color:var(--mut);line-height:1.35}
+.split2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin-top:6px}
+.col{border-radius:14px;padding:12px 12px 6px}.col h4{margin:0 0 6px;font-size:16px}
+.col p{margin:0;padding:7px 0;border-top:1px solid rgba(0,0,0,.07);font-size:14px;line-height:1.4;font-weight:600}
+.col.yes{background:light-dark(#e9f5e6,#16301d)}.col.yes h4{color:light-dark(#2f7a1f,#8fd67c)}
+.col.no{background:light-dark(#fdebe6,#3a1c17)}.col.no h4{color:light-dark(#c2341a,#ffb4a3)}
+.payb{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-top:10px;background:var(--yuzu);color:#14203a;border-radius:14px;padding:14px 16px}
+.payb small{display:block;font-weight:800;font-size:14px}.payb span{font-size:12.5px}.payb b{font-family:var(--d);font-weight:400;font-size:32px;white-space:nowrap}
+.icard{background:var(--paper);border-radius:18px;padding:18px;margin-top:12px}
+.ih{display:flex;align-items:center;gap:12px;margin-bottom:6px}
+.ih i{flex:none;width:44px;height:44px;border-radius:12px;display:grid;place-items:center;background:var(--bg)}
+.ih svg{width:24px;height:24px;fill:none;stroke:var(--shu);stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.ih h3{font-size:21px}
+.ir{display:grid;grid-template-columns:22px minmax(0,1fr);gap:8px;padding:10px 0;border-top:1px solid var(--line);font-size:15px;line-height:1.5}
+.ir:first-of-type{border-top:0}
+.ir u{text-decoration:none;width:22px;height:22px;border-radius:50%;display:grid;place-items:center;font-size:12px;font-weight:800;margin-top:1px}
+.ir u.y{background:#e7f3e3;color:#2f7a1f}.ir u.n{background:#fde3dc;color:var(--shu)}.ir u.i{background:var(--yuzus);color:#8a6400}
+.ir b{display:block;font-weight:700}.ir span{color:var(--mut);font-size:14px}
+.big2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin:6px 0 4px}
+.big2 div{background:var(--bg);border-radius:12px;padding:12px}
+.big2 small{display:block;font-size:12px;color:var(--mut)}.big2 b{font-family:var(--d);font-weight:400;font-size:24px;line-height:1.2}
+</style>
+<section id="info">
+<h2 class="st">알아두면 좋은 것</h2>
+<p class="lead">주제를 고르면 필요한 것만 보여요.</p>
+<div class="sub" id="isub" role="tablist" style="margin:0 0 4px"></div>
+<div id="infoList"></div>
+<h3 class="h2b">바로가기</h3>
+<div class="lk" style="margin-top:10px">
+<a href="https://www.vjw.digital.go.jp/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><rect x="4" y="4" width="6" height="6"/><rect x="14" y="4" width="6" height="6"/><rect x="4" y="14" width="6" height="6"/><path d="M14 14h2v2h-2zM18 18h2v2h-2zM14 18h2M18 14h2"/></svg><b>Visit Japan Web</b><span>입국 QR 등록 (공식 사이트, 앱 없음)</span></a>
+<a href="https://www.usj.co.jp/web/ko/kr/enjoy/app" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><rect x="7" y="2" width="10" height="20" rx="2"/><path d="M11 18h2"/></svg><b>유니버설 스튜디오 앱</b><span>대기 시간, 마리오 구역 정리권</span></a>
+<a href="https://www.usj.co.jp/web/ko/kr/tickets/lineup" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path d="M3 8a2 2 0 0 0 0 4v4h18v-4a2 2 0 0 0 0-4V5H3z"/></svg><b>유니버설 티켓 종류</b><span>익스프레스 패스 가격·구매 (공식)</span></a>
+<a href="https://www.usj.co.jp/web/ko/kr" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/></svg><b>유니버설 스튜디오 홈페이지</b><span>한국어, 영업시간과 공지</span></a>
+<a href="https://www.modetour.com/package/109522587?sno=M1186874&ANO=81202" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path d="M6 3h9l4 4v14H6z"/><path d="M14 3v5h5M9 13h7M9 17h7"/></svg><b>모두투어 상품 페이지</b><span>예약한 상품 원문 일정표</span></a>
+</div>
+<p class="note" style="margin-top:16px">모두투어 예약센터 1544-5252 (평일 09:00–18:00)</p>
+</section>
+</main>
+
+<style>
+.tab{position:fixed;left:0;right:0;bottom:0;z-index:9;background:var(--paper);border-top:1px solid var(--line);padding-bottom:env(safe-area-inset-bottom)}
+.tab .w{display:grid;grid-template-columns:repeat(4,minmax(0,1fr))}
+.tab button{border:0;background:none;min-height:62px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;color:var(--mut);cursor:pointer;font-size:13px;font-weight:600}
+.tab svg{width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.tab button[aria-selected=true]{color:var(--shu)}
+</style>
+<style>
+.kw{font-size:.86em;font-weight:600;color:var(--mut);margin-left:3px;white-space:nowrap}.kw::before{content:"("}.kw::after{content:")"}
+.must .kw,.must .kw *{color:inherit;opacity:.85}
+.kw2{display:block;font-size:12px;color:var(--mut);margin-top:2px}.kw3{display:block;font-family:Pretendard,system-ui,sans-serif;font-size:12px;font-weight:700;text-align:right}
+#lbd mark,.ir mark{background:#fde3dc;color:#c2341a;font-weight:800;padding:0 3px;border-radius:4px}
+.ths{display:flex;gap:6px}
+.th{flex:none;width:64px;height:44px;padding:0;border:0;border-radius:8px;overflow:hidden;cursor:zoom-in;background:var(--bg);box-shadow:0 0 0 1px var(--line)}
+.th svg{width:100%;height:100%;display:block}
+.figc{display:flex;gap:10px;align-items:center;width:100%;text-align:left;border:1px solid var(--line);background:var(--paper);border-radius:12px;padding:6px;margin:8px 0;cursor:zoom-in;font:inherit;color:inherit}
+.figi{flex:none;width:96px;height:68px;border-radius:8px;overflow:hidden;background:#fff}.figi svg{width:100%;height:100%;display:block}
+.figt{font-size:13px;color:var(--mut);line-height:1.35}.figt b{display:block!important;margin:0 0 2px!important;padding:0!important;border:0!important;color:var(--shu)!important;font-size:13px!important}
+.ir span .figc{margin-top:8px}
+#lb{position:fixed;inset:0;z-index:50;background:rgba(8,14,30,.78);display:flex;align-items:center;justify-content:center;padding:16px}#lb[hidden]{display:none}
+.lbx{position:relative;background:var(--paper);border-radius:18px;max-width:640px;width:100%;max-height:92vh;overflow:auto;padding:14px 16px 18px}
+.lbi{border-radius:12px;overflow:hidden;background:#fff}.lbi svg{width:100%;height:auto;display:block}
+.lbx h3{font-size:22px;margin:14px 0 6px}
+#lbd p{margin:0 0 8px;font-size:15px}#lbd ol{margin:4px 0;padding-left:20px;font-size:15px}#lbd li{padding:3px 0}
+.lbc{position:absolute;top:8px;right:8px;width:44px;height:44px;border-radius:50%;border:0;background:rgba(20,32,58,.75);color:#fff;font-size:18px;cursor:pointer;z-index:2}
+.lbl{display:inline-flex;align-items:center;min-height:44px;padding:0 14px;border-radius:10px;background:var(--ai2);color:var(--paper);font-weight:700;text-decoration:none;margin-top:8px}
+.pv{display:flex!important;justify-content:flex-start!important;align-items:flex-start;gap:12px!important}
+.pv i{flex:none;font-style:normal;font-size:12px;font-weight:800;border-radius:6px;padding:3px 8px;margin-top:2px;min-width:72px;text-align:center}
+.pv span{display:flex;flex-direction:column}.pv b{text-align:left!important;font-size:15px}.pv small{color:var(--mut);font-size:13px}
+.pv.must i{background:var(--shu);color:#fff}.pv.must b{font-weight:800}
+.pv.good i{background:var(--ai2);color:var(--paper)}.pv.good b{font-weight:600}
+.pv.opt i{background:var(--line);color:var(--mut)}.pv.opt{opacity:.7}.pv.opt b{font-weight:500}
+.ir.fade{opacity:.45}.ir u.x{background:var(--line);color:var(--mut)}
+</style>
+<div id="lb" hidden><div class="lbx" role="dialog" aria-modal="true" aria-labelledby="lbt"><button type="button" class="lbc" id="lbc" aria-label="닫기">✕</button><div class="lbi" id="lbi"></div><h3 id="lbt"></h3><div id="lbd"></div></div></div>
+<nav class="tab"><div class="w" role="tablist">
+<button role="tab" data-v="plan" aria-selected="true"><svg viewBox="0 0 24 24"><circle cx="5" cy="6" r="2"/><circle cx="19" cy="18" r="2"/><path d="M7 6h7a3 3 0 0 1 0 6H10a3 3 0 0 0 0 6h7"/></svg>일정</button>
+<button role="tab" data-v="money" aria-selected="false"><svg viewBox="0 0 24 24"><rect x="3" y="6" width="18" height="12" rx="2"/><circle cx="12" cy="12" r="2.5"/></svg>경비</button>
+<button role="tab" data-v="pack" aria-selected="false"><svg viewBox="0 0 24 24"><rect x="5" y="7" width="14" height="13" rx="2"/><path d="M9 7V5a3 3 0 0 1 6 0v2M9 13l2 2 4-4"/></svg>준비물</button>
+<button role="tab" data-v="info" aria-selected="false"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 11v6M12 7.5v.5"/></svg>정보</button>
+</div></nav>
+
+<script>
+{
+const D=[
+{s:"오사카",dt:"20일 일",city:"인천에서 오사카로",sub:"12월 20일 일요일",hotel:"오사카 프라자 호텔 (3성) 트윈룸",meal:"저녁 샤브샤브 정식 (특식)",w:"최저 4° 최고 10° 안팎 · 저녁에 도착해서 쌀쌀해요. 숏패딩이나 두꺼운 코트",move:"대형버스",
+ tl:[["~18일(금)","환전 받기","은행 앱으로 신청 → 집 근처 은행에서 수령 (19일 토요일은 은행 쉬어요). 공항 수령으로 했다면 20일 10:45쯤 제2터미널 은행 창구에서"],["10:30쯤","주차대행에 차 맡기기","노벨파킹, 제2터미널"],["11:00쯤","포켓와이파이 받기","제2터미널 3층 출국장 KT 로밍센터 (06:00~22:00), 미팅 장소와 같은 층"],["11:50","인천공항 미팅","제2터미널 3층 출국장, 인솔가이드 김경미 (010-6229-8199)"],["14:50","인천 출발","진에어 LJ355",["s:plane"]],["16:35","간사이공항 도착","입국 수속 후 오사카로 이동",["f:vjw"]],["저녁","샤브샤브 정식","3대 특식 중 첫 번째",["s:shabu"]],["밤","호텔 체크인","휴식, 편의점에서 내일 유니버설 스튜디오에 가져갈 페트병 음료 사기",["s:hotel"]]],
+ tip:"Visit Japan Web QR 코드를 미리 띄워 두면 입국이 빨라요. <a href=\"https://www.vjw.digital.go.jp/\" target=\"_blank\" rel=\"noopener\">등록하러 가기</a>"},
+{s:"유니버설",dt:"21일 월",city:"유니버설 스튜디오 재팬",sub:"12월 21일 월요일 · 혼잡 예상 '보통' · 영화 테마 놀이공원에서 하루 자유",hotel:"오사카 프라자 호텔 (어제와 같음)",meal:"아침 호텔식 · 점심·저녁은 각자",w:"바닷가라 시내보다 3~4° 더 춥게 느껴져요. 덥지 않아요! 가장 따뜻하게 입고 붙이는 핫팩, 목도리, 장갑",move:"대중교통",
+ tl:[["아침","호텔 조식 든든히!","파크 안 음식은 비싸고 줄도 길어요. 아침을 배부르게 먹고 가세요"],["오전","가이드와 함께 대중교통으로 이동","입장권과 가는 교통비 포함, 가이드는 안에 들어가지 않아요"],["종일","유니버설 스튜디오 자유 관광","슈퍼 닌텐도 월드, 해리포터, 미니언즈, 쥬라기 공원",["s:park","f:pass","f:plan"]],["저녁","각자 호텔로 돌아오기","이번 여행에서 대중교통을 직접 타는 유일한 때예요. 역 발매기에서 현금으로 표를 사요 (돌아오는 길을 가이드에게 미리 물어두세요)",["f:machine"]]],
+ tip:"<b>돈 아끼는 법</b> 아침은 호텔에서 든든히, 마실 건 전날 편의점에서 페트병으로 사 가기. 점심은 붐비는 12~13시를 피해 11시 전이나 14시쯤 먹으면 줄이 짧아요.<br>마리오 구역 정리권: 우리 날(보통)은 필요 없거나 오전 중엔 남아 있을 가능성이 커요. 그래도 입장하자마자 확인! 음식은 들고 들어갈 수 없고, 물은 페트병이나 물통만 돼요. 입장권은 포함이라 따로 살 필요 없어요. 마리오 구역(슈퍼 닌텐도 월드)은 입장하자마자 공식 앱에서 정리권을 먼저 받으세요. 방법은 준비물 탭의 앱 설치 항목에 있어요. 빠른 입장권(익스프레스 패스)은 미리 따로 사야 해요."},
+{s:"교토·나라",dt:"22일 화",city:"교토 구경하고 나라로",sub:"12월 22일 화요일 · 가장 많이 걷는 날",hotel:"노보텔 나라 (4성) 트윈룸, 대욕장(온천)",meal:"점심 유두부 정식 · 저녁 스시와 우동 정식",w:"하루 종일 밖을 걸어요. 얇은 옷을 겹쳐 입고, 버스 안에서는 벗을 수 있게",move:"대형버스",
+ tl:[["오전","아라시야마","토게쯔교, 노노미야 신사, 치쿠린 대나무 숲",["s:bamboo","s:bridge"]],["점심","유두부 정식","3대 특식 중 두 번째",["s:tofu"]],["오후","청수사, 니넨자카, 산넨자카","교토 대표 절과 옛 거리",["s:temple"]],["오후","후시미이나리 신사","붉은 도리이가 끝없이 이어진 길",["s:torii"]],["저녁","스시와 우동 정식","3대 특식 중 세 번째",["s:sushi"]],["밤","노보텔 나라 체크인","대욕장(온천) 이용",["s:onsen"]]],
+ tip:"편한 신발이 필수예요. 대욕장(온천)에 들고 갈 작은 파우치도 챙기세요."},
+{s:"귀국",dt:"23일 수",city:"나라, 오사카 들러 집으로",sub:"12월 23일 수요일",hotel:"없음 (귀국)",meal:"아침 호텔식 · 점심은 여행사가 1인 1,000엔을 줘서 자유식 (무료, 넘는 금액만 내 돈)",w:"밖은 쌀쌀하고 상점 안은 따뜻해요. 벗어서 들기 쉬운 겉옷",move:"대형버스",
+ tl:[["오전","가스가타이샤","석등이 늘어선 나라 대표 신사",["s:lantern"]],["오전","나라 사슴공원","사슴 과자(시카센베이) 주기",["s:deer"]],["점심 전","오사카성","천수각 내부는 미포함",["s:castle"]],["오후","도톤보리, 신사이바시","점심 자유식과 쇼핑",["s:neon"]],["17:35","간사이공항 출발","진에어 LJ356 · 면세품은 짐 부치기 전에",["f:kiosk"]],["19:45","인천 도착","해산",["s:home"]],["20:30쯤","포켓와이파이 반납","짐 찾고 나와서 3층 출국장 KT 로밍센터로 (22시 전). 22시 넘으면 1층 입국장 KT 로밍센터"],["반납 후","주차대행에서 차 찾기","노벨파킹"]],
+ tip:"면세로 산 물건은 출국할 때 공항 세관에서 확인받아야 세금을 돌려받아요. 물건과 영수증을 꺼내기 쉬운 곳에 두세요."}];
+
+const FC=[null,null,null,null]; // [최저,최고,강수확률] — 예보 나오면 채우기
+const DAYS=[["출발 전","필수로 낼 돈은 없어요"],["20일 일요일","저녁과 호텔 포함"],["21일 월요일","유니버설 스튜디오 가는 날, 돈이 가장 많이 들어요"],["22일 화요일","점심·저녁 특식 포함"],["23일 수요일","점심 1,000엔 지급"]];
+const INC=["유니버설 스튜디오 입장권 (4명 모두)","저녁 샤브샤브, 호텔","","점심 유두부, 저녁 스시와 우동, 호텔","아침, 점심값 1인 1,000엔 (여행사가 줘요)"];
+const M=[
+{d:0,n:"익스프레스 패스 (선택)",s:"안 사면 0, 사면 1인 가격 입력 (패스 4 ¥6,800~)",y:0,p:"card"},
+{d:1,n:"가이드·기사 경비",s:"꼭 내야 해요, 가이드가 안내할 때 현금으로",y:4000,p:"cash"},
+{d:1,n:"공항·편의점 음료",s:"도착 후 물과 간식",y:500,p:"cash"},
+{d:2,n:"점심",s:"놀이공원 안 식당",y:3000,p:"card"},
+{d:2,n:"간식·음료",s:"추로스, 팝콘 등",y:1500,p:"card"},
+{d:2,n:"저녁",s:"놀이공원 안 또는 호텔 근처",y:3500,p:"card"},
+{d:2,n:"호텔 돌아오는 교통비",s:"역 발매기에서 현금으로 표 사기",y:500,p:"cash"},
+{d:3,n:"음료·간식",s:"자판기, 편의점",y:700,p:"cash"},
+{d:3,n:"니넨자카 간식",s:"말차 디저트 등, 선택",y:800,p:"cash"},
+{d:4,n:"사슴 과자",s:"노점이라 현금만 돼요",y:200,p:"cash"},
+{d:4,n:"도톤보리 점심 (1,000엔 넘는 부분)",s:"여행사가 1인 1,000엔을 줘요. 더 비싼 걸 먹거나 더 먹으면 그만큼 내 돈",y:1500,p:"cash"},
+{d:4,n:"신사이바시 쇼핑",s:"드럭스토어 등, 영수증 챙기기",y:0,p:"card"},
+{d:4,n:"공항 편의점",s:"출국 전",y:500,p:"cash"}];
+
+const PAY=[["must","엔화 현금 + 동전지갑","가이드 경비, 노점, 자판기, 귀가 교통비. 1,000엔 지폐를 넉넉히"],["must","해외 결제되는 카드 1장","쓰던 비자·마스터 신용카드면 충분해요"],["good","예비 카드 1장","다른 카드사 것, 분실 대비"],["opt","트래블카드","해외 수수료 절약용, 없어도 돼요"]];
+
+const P=[
+["서류와 앱",[["여권","유효기간 6개월 이상 남았는지","","","유효기간 6개월 미만이면 출국 못 해요"],["Visit Japan Web 등록","입국 심사와 세관 신고를 미리 해 두는 QR","https://www.vjw.digital.go.jp/","{{fig:vjw}}<b>왜?</b> 일본 입국 심사와 세관 신고를 미리 온라인으로 해 두는 일본 정부 공식 서비스예요. 해 두면 공항에서 종이 서류를 쓰지 않고 QR만 보여주면 돼요.<b>어떻게?</b><ol><li>휴대폰으로 오른쪽 열기 버튼을 눌러 사이트에 들어가요 (앱 아님, 웹사이트)</li><li>이메일로 계정을 만들어요</li><li>본인 여권 정보를 등록하고, 가족 3명은 동반 가족으로 추가해요</li><li>입국 예정 등록: 12/20, 진에어 LJ355, 간사이공항</li><li>입국 심사·세관 신고 정보를 입력하면 QR 코드 1개가 나와요 (입국 심사와 세관에 같이 써요)</li><li>도착하면 입국 심사대와 세관에서 QR을 보여줘요 (캡처해 두면 편해요)</li></ol>"],["주차대행 예약 (노벨파킹)","인천공항 제2터미널, 20일 맡기고 23일 밤 찾기","https://www.nobelparking.com/"],["인솔자 연락 받기","출발 2~3일 전 카톡과 전화로 직접 연락이 와요"],["유니버설 스튜디오 공식 앱 설치","마리오 구역 들어갈 정리권 받기, 대기 시간 확인","https://www.usj.co.jp/web/ko/kr/enjoy/app","{{fig:pass}}<b>왜?</b> 슈퍼 닌텐도 월드(마리오 구역)는 사람이 많아서 입장권이 있어도 구역에 바로 못 들어가요. 정해진 시간에만 들어갈 수 있는 무료 정리권이 필요한데, 이걸 앱에서 받아요. <mark>우리 상품 입장권에는 정리권이 들어 있지 않아요.</mark><b>어떻게?</b><ol><li>출발 전에 오른쪽 열기 버튼 → 앱스토어(아이폰) 또는 구글플레이(안드로이드)에서 '유니버설 스튜디오 재팬' 공식 앱 설치</li><li><mark>파크에 들어가자마자</mark> 앱에서 입장권 QR을 등록하고 '정리권' 메뉴에서 시간을 골라 받아요</li><li>정리권은 일찍 마감될 수 있으니 입장 후 가장 먼저 받으세요</li><li>받은 시간에 슈퍼 닌텐도 월드 입구에서 앱 화면을 보여주면 돼요</li></ol>붐비지 않는 날은 정리권 없이 들어갈 수도 있어요. 앱에서는 놀이기구 대기 시간도 볼 수 있어요.","입장하자마자 마리오 구역 정리권부터 받기"],["항공권·일정표 캡처","인터넷 없을 때 대비"]]],
+["돈과 카드",[["엔화로 환전","달러는 필요 없어요, 경비 탭의 현금 금액만큼","","<b>어디서?</b> 세 가지 중 편한 걸로 하세요.<ol><li><b style='display:inline'>은행 앱 환전 (추천)</b> 쓰는 은행 앱에서 엔화 환전을 신청하고, 집 근처 지점이나 인천공항 은행 창구에서 받아요. 앱에서 하면 환율 우대를 받을 수 있어요. 공항에서 받으려면 수령 장소를 인천공항 제2터미널로 고르세요.</li><li><b style='display:inline'>트래블카드 + 일본 ATM</b> 트래블월렛·트래블로그 같은 카드에 엔화를 충전해 두고, 일본 세븐일레븐 ATM에서 필요할 때 뽑아요. 카드마다 인출 수수료 조건이 다르니 미리 확인하세요.</li><li><b style='display:inline'>공항 환전소에서 바로</b> 가장 편하지만 <mark class='no'>환율이 제일 불리해요.</mark> 깜빡했을 때만 쓰세요.</li></ol><b>몇 엔짜리로 몇 장?</b> (4명 ¥50,000 기준)<ol><li><b style='display:inline'>1만 엔 × 2장</b> 가이드 경비 봉투용 1장 + 큰 지출 대비 1장</li><li><b style='display:inline'>5천 엔 × 2장</b> 가이드 경비 봉투용 1장 + 도톤보리 점심·쇼핑용 1장</li><li><b style='display:inline'>1천 엔 × 20장</b> <mark>자판기·역 표 발매기·사슴 과자·노점은 1천 엔짜리와 동전만 받는 곳이 많아요</mark>. 가이드 경비에도 1장</li></ol><b>가이드 경비 봉투</b> 1만 + 5천 + 1천 = ¥16,000을 미리 봉투에 넣어 두면 거스름돈 없이 바로 낼 수 있어요.<b>신청할 때</b> 은행 앱에서 권종(지폐 종류)을 고를 수 있으면 위처럼 고르고, 못 고르면 창구에서 '천 엔짜리 많이'라고 말하세요.<br><b>얼마나?</b> 경비 탭의 현금 금액(4명 ¥50,000)만큼 바꾸고, <mark>가이드 경비 ¥16,000은 봉투에 따로 넣어 두세요.</mark> 천 엔짜리로 섞어 받으면 쓰기 편해요.","가이드 경비 4명 ¥16,000은 꼭 현금으로"],["해외 결제되는 카드","쓰던 비자·마스터 신용카드면 돼요"],["트래블카드 (선택)","해외 수수료 절약용, 없어도 돼요","","<b>트래블카드가 뭐예요?</b> 해외에서 쓰려고 만드는 체크카드예요. 은행·핀테크 앱에서 신청하고, 원화로 엔화를 미리 충전해 두면 일본에서 결제할 때 해외 수수료가 거의 없어요. 트래블월렛, 하나 트래블로그, 신한 SOL트래블 같은 것들이 있어요.<b>앱으로 만들 수 있나요?</b> 네, 해당 앱에서 신청해요. 다만 실물 카드가 집으로 배송되는 데 며칠 걸려서, 만들 거면 지금 바로 신청하세요.<b>꼭 필요한가요?</b> <mark>아니에요.</mark> 지금 쓰는 비자·마스터 신용카드로도 일본에서 결제돼요. 해외 수수료가 조금 붙을 뿐이고, 우리 카드 사용 예상액(약 ¥32,000) 기준이면 몇천 원 차이예요. 시간이 빠듯하면 그냥 쓰던 카드를 챙기세요."],["예비 카드",""],["동전지갑",""]]],
+["전자기기",[["인터넷: 뭘 고를까?","포켓와이파이, eSIM, 로밍 비교","","<span class='itabs' role='tablist'><button type='button' role='tab' data-t='0' aria-selected='true'>추천</button><button type='button' role='tab' data-t='1' aria-selected='false'>포켓와이파이</button><button type='button' role='tab' data-t='2' aria-selected='false'>eSIM</button><button type='button' role='tab' data-t='3' aria-selected='false'>로밍</button></span><span class='ip on' data-p='0'><b>우리 가족 추천</b> 포켓와이파이 1대 + 한 명만 eSIM이나 로밍. 포켓와이파이로 4명과 노트북을 다 쓰고, 혹시 떨어질 때를 대비해 한 명만 따로 준비하면 충분해요.</span><span class='ip' data-p='1'><b>뭐예요?</b> 들고 다니는 작은 와이파이 공유기예요. 휴대폰 4대와 노트북까지 한 번에 연결돼요.<b>이럴 때 좋아요</b> 4명이 같이 다니고 노트북도 쓸 때. 노트북은 와이파이만 고르면 끝이에요.<b>주의</b> <mark class='no'>기계를 든 사람과 떨어지면 나머지는 인터넷이 끊겨요.</mark> 매일 밤 충전해야 해요.<b>예약하기</b><p class='hls'><a class='hl' href='https://www.waug.com/ko/activities/124328' target='_blank' rel='noopener'>KT 로밍에그 예약 (와그)</a><a class='hl' href='https://kr.trip.com/blog/japan-pocket-wifi/' target='_blank' rel='noopener'>수령 장소 안내 (트립닷컴)</a></p><ol><li>인터넷으로 날짜(12/20~12/23)를 골라 예약해요</li><li>출발 날 인천공항 제2터미널 3층 KT 로밍센터에서 받아요. 미팅 장소와 같은 층이에요</li><li>귀국할 때 인천공항 제2터미널에서 반납해요. 23일 19:45 도착이라 입국장(1층)으로 나온 뒤 <mark>3층 출국장 체크인 카운터 쪽 KT 로밍센터(06:00~22:00)</mark>로 올라가서 반납하세요. 22시가 넘으면 <mark>1층 입국장 KT 로밍센터(22:00~06:00)</mark>에서 반납해요. 정확한 위치는 예약 완료 문자에서 다시 확인하세요</li></ol></span><span class='ip' data-p='2'><b>뭐예요?</b> 휴대폰 안에 설치하는 일본용 데이터 상품이에요. 기계를 들고 다닐 필요가 없어요.<b>이럴 때 좋아요</b> 각자 따로 다닐 때, 또는 포켓와이파이와 떨어질 때를 대비한 1명용으로.<b>내 폰이 되나요?</b> 전화 키패드에 *#06# 을 눌러 EID가 나오면 쓸 수 있어요.<b>사기</b><p class='hls'><a class='hl' href='https://experiences.myrealtrip.com/products/7093547' target='_blank' rel='noopener'>마이리얼트립 (카톡으로 받음)</a><a class='hl' href='https://transit.navitime.com/ko/esim/country/japan/' target='_blank' rel='noopener'>NAVITIME (일본 회사, 한국어)</a><a class='hl' href='https://www.airalo.com/ko/Japan-esim' target='_blank' rel='noopener'>Airalo</a></p><ol><li>'일본 4일 이상' 상품을 사요. 노트북을 폰에 연결하려면 핫스팟(테더링) 되는 상품인지 확인하세요</li><li>메일이나 카톡으로 온 QR을 출발 전 집 와이파이에서 설치해요 (<mark class='no'>QR은 한 번만 쓸 수 있어요</mark>)</li><li>일본 도착 후 설정에서 그 eSIM의 데이터 로밍을 켜요</li></ol></span><span class='ip' data-p='3'><b>뭐예요?</b> 지금 쓰는 통신사(SKT, KT, LG U+)의 해외 데이터 요금제예요.<b>이럴 때 좋아요</b> 아무것도 설치하기 싫을 때. 통신사 앱에서 신청만 하면 끝이고 내 번호로 전화도 그대로 받아요.<b>주의</b> 보통 셋 중 <mark class='no'>가장 비싸요.</mark></span>"],["돼지코 (110V 변환 플러그)","다이소에서 사면 돼요, 4개 정도","","<b>뭐예요?</b> 일본 콘센트는 납작한 핀 두 개짜리라 한국 둥근 플러그가 안 들어가요. 그 사이에 끼우는 변환 플러그예요.<b>어디서 사요?</b><ol><li><b style='display:inline'>다이소</b> 가장 싸고 쉬워요. '110V 변환 플러그'나 '돼지코'를 찾으세요</li><li><b style='display:inline'>편의점·마트·온라인</b> 쿠팡 등에서 멀티 어댑터로 사도 돼요</li><li><b style='display:inline'>깜빡했다면</b> 인천공항 편의점이나 일본 편의점에서도 팔아요. 호텔 프런트에서 빌려주는 곳도 있어요</li></ol><b>몇 개?</b> 방 2개라 방마다 2개씩, 4개 정도면 넉넉해요. 멀티탭을 하나 가져가서 돼지코 하나에 꽂으면 여러 개를 한 번에 충전할 수 있어요.<b>주의</b> 휴대폰 충전기와 노트북 충전기는 대부분 일본 전압에서도 돼요. <mark class='no'>한국 전용 드라이기·고데기는 일본에서 제대로 안 될 수 있으니</mark> 호텔 드라이기를 쓰세요."],["보조배터리","1인 2개까지, 비행기 안에서 사용 금지","","{{fig:battery}}<b>들고 타요? 부쳐요?</b> <mark class='no'>꼭 들고 타요. 부치는 짐(캐리어)에 넣으면 안 돼요.</mark> 보안검색에서 캐리어를 다시 열어야 할 수 있어요.<b>규칙</b><ol><li>1인당 최대 2개까지</li><li><mark class='no'>비행기 안에서는 충전도 사용도 금지</mark></li><li>머리 위 선반 말고 좌석 앞주머니나 좌석 아래에 두기 (진에어 포함)</li><li>단자에 절연 테이프를 붙이거나 하나씩 파우치·비닐에 넣기</li><li>100Wh(약 27,000mAh) 이하는 그냥 들고 탈 수 있어요. 배터리 뒷면 용량을 확인하세요</li></ol>","꼭 손에 들고 타요! 캐리어에 넣어 부치면 안 돼요"],["충전 케이블",""]]],
+["옷과 생활",[["숏패딩 또는 두꺼운 코트","롱패딩은 실내에서 더워요"],["목도리·장갑·모자","특히 유니버설 스튜디오 가는 날"],["붙이는 핫팩","놀이기구 탈 때 주머니 핫팩은 떨어지기 쉬워요"],["얇은 긴팔·니트 여러 벌","겹쳐 입고 벗기 편하게"],["편한 운동화","매일 많이 걸어요"],["대욕장(온천)용 작은 파우치","22일 노보텔 나라"],["유니버설 스튜디오 들고 갈 것","물은 페트병·물통만, 음식은 안 돼요","","<b>들고 들어갈 수 있는 것</b><ol><li><mark>페트병 음료</mark> (물, 차 등)</li><li><mark>물통·보온병</mark> (따뜻한 차를 담아 가면 추운 날 좋아요)</li></ol><b>들고 들어갈 수 없는 것</b><ol><li><mark class='no'>음식 전부</mark> (도시락, 주먹밥, 과자, 사탕 포함)</li><li><mark class='no'>병·캔 음료</mark>, 테이크아웃 컵, 종이팩처럼 뚜껑을 못 닫는 것</li><li><mark class='no'>술</mark></li><li><mark class='no'>셀카봉, 삼각대</mark></li></ol><b>언제 준비해요?</b><ol><li><b style='display:inline'>20일 밤</b> 호텔 근처 편의점에서 다음 날 마실 페트병 음료를 1인 1~2병 사 두세요</li><li><b style='display:inline'>21일 아침</b> 호텔 조식을 든든히 먹어요. 물통이 있으면 호텔에서 따뜻한 물이나 차를 채워요</li></ol><b>입장할 때</b> 보안 검색에서 물통과 페트병은 손에 들고 통과해요. 내용물을 확인하거나 마셔 보라고 할 수 있어요.<b>나갔다 다시 못 들어와요</b> 일반 입장권은 재입장이 안 돼서, 밖에서 밥을 먹고 다시 들어갈 수 없어요. 식비는 경비 탭에 미리 잡아 뒀어요.","음식은 반입 금지! 물은 페트병·물통만 돼요"],["상비약",""],["우산","비 오면 밖 일정이 많아서, 4명이면 2개","","<b>왜 챙겨요?</b> 12월 오사카는 비가 적은 편이지만 <mark>한 달에 6~7일은 비가 와요</mark>. 실제로 출발 전 주(12/13, 14, 17일)에도 비 예보가 있어요.<b>우리 일정은 대부분 밖이에요</b><ol><li><b style='display:inline'>21일</b> 유니버설 스튜디오 줄 서기</li><li><b style='display:inline'>22일</b> 아라시야마 대숲, 청수사, 후시미이나리</li><li><b style='display:inline'>23일</b> 나라 사슴공원, 오사카성, 도톤보리</li></ol><mark class='no'>겨울비에 옷이 젖으면 훨씬 추워요.</mark> 가이드를 따라 움직여서 비를 피해 쉬기도 어려워요.<b>여행 날(20~23일) 비 예보는?</b> 아직 예보가 나오지 않았어요. <mark>출발 2~3일 전(17~18일)에 다시 확인</mark>하세요.<b>얼마나?</b> 4명이면 가벼운 접이식 우산 2개면 충분해요. 깜빡해도 일본 편의점에서 비닐우산을 살 수 있어요.","20~23일 예보는 아직 발표 전이에요. 17~18일에 확인!"],["액체류는 100ml 이하 용기로","큰 건 부치는 짐에","","","100ml 넘는 액체·젤·스프레이는 기내 반입 금지"]]],
+["안 챙겨도 되는 것",[["세면도구·수건","호텔에 샴푸, 비누, 칫솔·치약, 수건이 있어요","","<b>호텔에 있는 것</b><ol><li>샴푸, 린스, 바디워시(비누)</li><li>칫솔·치약</li><li>수건 (큰 수건, 작은 수건)</li><li>드라이기</li></ol><b>주의</b> 일본은 일회용 플라스틱을 줄이려고 <mark>칫솔·빗 같은 어메니티를 방이 아니라 로비에 두는 호텔</mark>이 많아요. 방에 없으면 체크인할 때 로비에서 챙기거나 프런트에 물어보세요.<b>그래도 챙기면 좋은 것</b><ol><li>스킨·로션·클렌징 같은 <mark>화장품</mark> (호텔엔 거의 없어요)</li><li>렌즈 용품, 면도기, 머리끈</li><li>평소 쓰는 칫솔이 편하면 그것도</li></ol>액체 화장품은 100ml 넘으면 부치는 짐에 넣으세요."],["수영복","대욕장(온천)은 수영복 없이 이용해요","","<b>왜 수영복이 필요 없나요?</b> 일본 온천과 대욕장은 남탕·여탕이 나뉜 목욕탕이라 한국 목욕탕처럼 <mark>옷을 다 벗고 들어가요</mark>. <mark class='no'>수영복을 입고 들어가는 건 오히려 안 돼요</mark>.<b>옷을 빌려주나요?</b> <mark>목욕할 때 입는 옷은 없어요.</mark> 대신 일본 호텔은 보통 객실에 실내복(잠옷)이 있어서 방에서 대욕장까지 그걸 입고 오가요. 노보텔 나라에서 실내복 차림으로 다녀도 되는지는 <mark>체크인할 때 물어보세요.</mark><b>알아두면 좋은 예절</b><ol><li><mark>몸을 먼저 씻어요</mark><br>탕에 들어가기 전에</li><li>작은 수건은 탕 물에 담그지 않아요 (머리 위에 올려두거나 옆에 둬요)</li><li>긴 머리는 묶어요</li><li><mark class='no'>문신이 있으면</mark> 이용이 제한될 수 있어요</li></ol>"],["달러","엔화만 있으면 돼요"]]]];
+
+const IC={ticket:'<path d="M3 8a2 2 0 0 0 0 4v4h18v-4a2 2 0 0 0 0-4V5H3z"/><path d="M14 5v11" stroke-dasharray="2 2"/>',onsen:'<path d="M4 15c0 3 4 5 8 5s8-2 8-5"/><path d="M8 4c-1 2 1 3 0 5M12 3c-1 2 1 3 0 5M16 4c-1 2 1 3 0 5"/><path d="M3 15h18"/>',bowl:'<path d="M3 11h18a9 9 0 0 1-18 0zM8 20h8M9 3l2 6M15 3l-2 6"/>',yen:'<circle cx="12" cy="12" r="9"/><path d="M8 7l4 5 4-5M12 12v6M9 13h6M9 16h6"/>',guide:'<circle cx="12" cy="7" r="3"/><path d="M6 21v-2a6 6 0 0 1 12 0v2M19 3v8M19 3l3 2-3 2"/>',bus:'<rect x="4" y="3" width="16" height="15" rx="2"/><path d="M4 11h16M7 18v3M17 18v3"/><circle cx="8" cy="14.5" r="1"/><circle cx="16" cy="14.5" r="1"/>',gift:'<path d="M4 11h16v10H4zM3 7h18v4H3zM12 7v14M12 7S10 3 8 3.5 7 7 12 7zM12 7s2-4 4-3.5S17 7 12 7z"/>',plane:'<path d="M21 16v-2l-8-5V3.5a1.5 1.5 0 0 0-3 0V9l-8 5v2l8-2.5V19l-2 1.5V22l3.5-1 3.5 1v-1.5L13 19v-5.5z"/>',pass:'<rect x="5" y="3" width="14" height="18" rx="2"/><circle cx="12" cy="10" r="3"/><path d="M9 16h6"/>',drop:'<path d="M12 3s6 7 6 11a6 6 0 0 1-12 0c0-4 6-11 6-11z"/>',cloud:'<path d="M7 18h10a4 4 0 0 0 0-8 6 6 0 0 0-11.5 1.5A3.3 3.3 0 0 0 7 18z"/>',coat:'<path d="M9 3l3 3 3-3 4 3-2 5v10H7V11L5 6zM12 6v15"/>',rec:'<path d="M6 3h12v18l-3-2-3 2-3-2-3 2z"/><path d="M9 8h6M9 12h6"/>',ring:'<circle cx="12" cy="14" r="6"/><path d="M9 5l3 3 3-3-1-2h-4z"/>',list:'<path d="M9 6h11M9 12h11M9 18h11M4 6l1 1 2-2M4 12l1 1 2-2M4 18l1 1 2-2"/>',bag:'<rect x="5" y="7" width="14" height="13" rx="2"/><path d="M9 7V5a3 3 0 0 1 6 0v2"/>'};
+const IT=[
+{t:"상품 혜택",c:[
+ {ic:"gift",h:"우리 상품 혜택",tiles:[["ticket","유니버설 스튜디오","입장권 포함","가는 길 가이드 동행"],["onsen","온천 호텔","나라 1박","대욕장(온천)"],["bowl","특식","3번","샤브샤브 · 유두부 · 스시+우동"],["yen","자유식","1,000엔","여행사가 줘요 (무료) · 23일 점심"],["guide","인솔가이드","동행","출발 2~3일 전 연락"],["bus","대형버스","45인승","20·22·23일 이동"]]},
+ {ic:"list",h:"포함된 것과 안 된 것",split:[["포함",["국제선 항공","현지 버스","각종 세금","호텔 3박 (2인 1실)","일정표 속 식사","관광지 입장료","여행자 보험 (최대 1억)"]],["불포함",["가이드·기사 경비 1인 ¥4,000","음료·술 등 개인 경비","21일 점심·저녁","23일 점심 초과분"]]],pay:["현지에서 꼭 낼 돈","¥16,000","가이드·기사 경비 4명분, 현금"]}]},
+{t:"공항·입국",c:[
+ {ic:"bus",h:"인천공항 주차대행",r:[["y","노벨파킹 주차대행 예약","<a class='lbl' href='https://www.nobelparking.com/' target='_blank' rel='noopener'>노벨파킹 예약하러 가기</a>"],["i","제2터미널(T2)로 예약","진에어는 제2터미널이에요"],["i","차 맡기기: 12/20 오전","11:50 미팅 전에 여유 있게"],["i","차 받기: 12/23 밤","19:45 도착 후 짐 찾고 나오는 시간 생각해서 알려주기"]]},
+ {ic:"plane",h:"미팅과 항공편",big:[["미팅","12/20 11:50"],["장소","인천 T2 3층"]],r:[["i","인천공항 제2터미널 3층 출국장","출발 2~3일 전 인솔자가 카톡·전화로 연락해요"],["i","인솔가이드 김경미","한국 010-6229-8199 · 일본에서 쓸 번호는 출발 전 연락 때 확인"],["i","가는 편 LJ355","12/20 14:50 인천 → 16:35 간사이"],["i","오는 편 LJ356","12/23 17:35 간사이 → 19:45 인천"]]},
+ {ic:"pass",h:"입국 준비",r:[["y","여권 유효기간 6개월 이상",""],["y","관광이면 비자 필요 없어요",""],["y","Visit Japan Web으로 입국 QR 미리 만들기","QR 1개로 입국 심사와 세관 모두{{fig:vjw}}"],["i","외국·이중국적자","해당 나라 대사관에 직접 확인"]]},
+ {ic:"bag",h:"보조배터리",r:[["y","손에 들고 타기","부치는 짐에 넣으면 안 돼요{{fig:battery}}"],["i","1인당 최대 2개, 100Wh(약 27,000mAh) 이하",""],["n","비행기 안에서 충전·사용 금지","선반 말고 앞주머니나 좌석 아래에"],["y","단자에 절연 테이프 또는 파우치에 따로",""]]},
+ {ic:"drop",h:"기내 액체류",r:[["n","100ml 넘는 용기는 기내에 못 가져가요","액체, 젤, 스프레이 모두"],["y","큰 화장품·치약·음료는 부치는 짐에",""]]},
+ {ic:"ring",h:"금 장신구",r:[["i","착용한 금도 일본 세관 신고 대상","신고 안 하면 처벌·압수될 수 있어요"],["y","비싼 금 장신구는 한국에 두고 가기",""]]}]},
+{t:"유니버설",c:[
+ {ic:"ticket",h:"안내문 쉽게 풀이",r:[["y","입장권","이미 포함이에요. 이것만 있어도 파크 안 놀이기구 다 탈 수 있어요 (줄은 서야 해요)"],["i","익스프레스 패스 = 줄 서기 단축권","유료 · 4명 합계 ¥27,200부터 (패스 4 최저가 기준). 정해진 놀이기구 몇 개를 짧은 줄로 타요.<br>마리오 구역 <b>확약권(확실한 입장 시간)</b>이 들어 있는 패스는 더 비싸요. 예: 패스 7 (마리오 카트·요시·동키콩·해리포터 포함) 1인 ¥21,800부터 → 4명 ¥87,200부터.<br>여행사가 대신 사 줄 수 없어서 원하면 직접 사야 해요"],["i","슈퍼 닌텐도 월드(마리오 구역)는 들어가는 시간이 정해져 있어요","입장권만으로는 바로 못 들어갈 수 있어요"],["y","정리권 = 무료 입장 시간표","0원 · 선착순. 당일 공식 앱에서만 받아요. 우리는 이걸 쓰면 돼요{{fig:plan}}"],["i","21일은 정리권 없이 들어갈 수도 있어요","앱에 '정리권 없이 입장 가능'이 뜨면 바로 가면 돼요"]]},
+ {ic:"yen",h:"익스프레스 패스를 사면 (선택)",big:[["패스 4 · 4명 합계","¥27,200부터"],["확약권 포함 패스 7 · 4명","¥87,200부터"]],r:[["i","1인 최저가: 패스 4 ¥6,800 · 5 ¥12,200 · 7 ¥14,100 · 8 ¥15,500 (모두 최저가)","1인 가격, 입장권과 별도"],["n","날짜와 남은 수량에 따라 값이 올라가요","21일은 크리스마스 시즌이라 시작가보다 비쌀 가능성이 커요"],["n","4세 이상은 한 명씩 다 사야 해요","4명이면 4장"],["i","숫자(4·5·7)는 줄 단축 놀이기구 개수","같은 4라도 들어 있는 놀이기구가 달라요. 아이 키 제한도 확인"],["n","마리오 구역 확약권이 들어 있는지 꼭 확인","상품 이름에 'エリア入場確約券付き'(확약권 포함)라고 적힌 패스여야 해요"],["y","사려면 공식 홈페이지 티켓 페이지에서","붐비는 날은 매진될 수 있어 빨리 결정하세요<br><a class='lbl' href='https://www.usj.co.jp/web/ja/jp/tickets/lineup/expresspass' target='_blank' rel='noopener'>익스프레스 패스 사러 가기 (공식 WEB 티켓 스토어)</a><br>결제: 비자·마스터 등 해외 카드, 일시불만. 결제하면 바로 QR이 나와요"]]},
+ {ic:"cloud",h:"21일(월) 얼마나 붐빌까?",big:[["혼잡 예상","보통"],["단계","6단계 중 3"]],r:[["y","우리 날 정리권은?","<mark>정리권이 필요 없거나, 필요하더라도 오전 중에는 남아 있을 가능성이 커요.</mark><br>오후엔 늦은 시간대만 남을 수 있으니 입장하자마자 받기.<br>앱에 '정리권 없이 입장 가능'이 뜨면 바로 가면 돼요"],["i","평일이라 주말보다는 덜 붐벼요","일본 학교 겨울방학 전이에요"],["n","크리스마스가 가까워질수록 붐벼요","24·25일 전후와 연말이 가장 혼잡해요"],["i","공식 운영 9:00~21:00","실제로는 조금 일찍 열 때가 많아요"],["y","마리오 구역 정리권은 입장하자마자 확인","개장 직후와 저녁엔 정리권 없이 들어갈 때가 많아요"]]},
+ {ic:"ticket",h:"정리권 받는 전략",r:[["y","비용 없음 (무료)","앱에서만 받아요"],["i","21일은 보통 날이라 넉넉한 편","오전 중엔 남아 있을 가능성이 커요. 그래도 입장하자마자 확인"],["y","출발 전: 앱 설치 + 로그인","공항이나 호텔 와이파이에서 미리"],["y","20일 밤: 가이드에게 21일 도착 시간 묻기","입장권(QR)을 언제 받는지도 확인"],["y","입장하자마자: 한 폰에 4명 입장권 등록","대표 1명이 4명분 정리권을 한 번에 받아요"],["i","시간은 너무 늦지 않게","받은 시간까지는 다른 놀이기구를 타면 돼요"],["n","인터넷 필수","포켓와이파이를 든 사람이 받아야 해요"],["i","혹시 마감됐으면 추첨권(뽑기)이나 저녁에 다시 확인",""]]},
+ {ic:"guide",h:"우리 가족은?",r:[["y","기본: 안 사고 무료 정리권으로","입장하자마자 앱에서 정리권부터 받기"],["i","줄 서는 시간을 확 줄이고 싶다면 패스 구매","마리오 구역은 정리권 시간에 맞춰 가면 구역 입장은 금방이에요.<br>하지만 <mark>구역 안 놀이기구(마리오 카트 등)는 따로 줄을 서야</mark> 하고 오래 기다려요. 패스는 이 줄을 줄여줘요"]]}]},
+{t:"교통·결제",c:[
+ {ic:"bag",h:"교통은 언제 필요해요?",big:[["직접 타는 날","21일 저녁"],["횟수","딱 1번"]],r:[["y","20·22·23일은 전용 버스","교통비 신경 쓸 필요 없어요"],["y","21일 아침 유니버설 스튜디오 가는 길","가이드와 함께, 교통비 포함"],["i","21일 저녁 호텔로 돌아오는 길만 직접","역 발매기에서 현금으로 표 사기, 가는 길에 역 이름을 메모해 두세요{{fig:machine}}"],["x","교통카드 ICOCA는 안 만들어도 돼요","한 번 타려고 만들 필요 없어요"]]},
+ {ic:"rec",h:"현금만 있어도 될까요?",r:[["y","현금 + 쓰던 신용카드 1장이면 충분해요",""],["i","현금만으로도 가능은 해요","하지만 놀이공원·쇼핑은 카드가 편하고, 분실 대비로 카드 1장은 꼭"],["i","트래블카드는 선택","해외 수수료를 아끼는 용도, 배송에 며칠 걸려요"],["i","자판기는 동전과 1,000엔 지폐","5,000엔·10,000엔 지폐는 안 받는 곳이 많고, 신용카드는 거의 안 돼요"]]}]},
+{t:"날씨·옷",c:[
+ {ic:"cloud",h:"날짜별 예보",fc:1,r:[]},
+ {ic:"cloud",h:"12월 하순 오사카",big:[["아침","4° 안팎"],["낮","10° 안팎"]],r:[["i","서울 11월 중순쯤 날씨","영하는 드물고 눈도 거의 안 쌓여요"],["i","바닷바람 때문에 아침저녁은 더 쌀쌀해요",""],["i","비 오는 날은 한 달에 6~7일 정도","출발 2~3일 전 예보 확인"]]},
+ {ic:"coat",h:"이렇게 입으세요",r:[["y","숏패딩이나 두꺼운 코트","롱패딩은 실내에서 더워요"],["y","얇은 옷 여러 겹","버스·가게 안에서 벗기 쉽게"],["y","유니버설 스튜디오 가는 날은 가장 따뜻하게","바닷가라 3~4° 더 춥게 느껴져요, 붙이는 핫팩"],["y","편한 운동화","22일이 가장 많이 걸어요"]]}]},
+{t:"면세 환급",c:[
+ {ic:"rec",h:"2026년 11월부터 바뀐 방식",r:[["y","영상으로 보기","<a class='lbl' href='https://m.naver.com/shorts/?seedMediaId=701E03E5B3C4F4FB9387BB9EAD3D6B3A7A4A&amp;serviceType=CLIP' target='_blank' rel='noopener'>면세 환급 영상 보기 (네이버)</a>"],["i","가게에서는 세금 포함 가격으로 계산","환급받을 카드 등을 그때 등록해요"],["i","출국할 때 공항 세관 확인 후 돌려받아요","돈은 가게나 환급 업체가 돌려줘요"],["y","환급 방법은 가게마다 달라요","신용카드, 현금, 앱, 은행 송금 등, 카드가 제일 편해요"]]},
+ {ic:"bag",h:"놓치지 마세요",r:[["i","한 가게에서 하루에 세금 빼고 5,000엔 이상 사야 환급 대상","못 넘으면 환급 없음. 넘으면 산 금액 전체의 세금(보통 10%)을 돌려받아요. 그래서 한 곳에서 몰아서 사요"],["n","짐 부치기 전에 공항 면세 단말에 여권부터","면세품이 부칠 짐에 있으면 특히{{fig:kiosk}}"],["n","면세품은 일본에서 뜯거나 먹지 않기","환급을 못 받을 수 있어요"]]}]}];
+
+const N=(x,y,n)=>`<g><circle cx="${x}" cy="${y}" r="11" fill="#e2461f"/><text x="${x}" y="${y+4.5}" text-anchor="middle" font-size="13" font-weight="800" fill="#fff">${n}</text></g>`;
+const T=(x,y,t,sz=11,c="#14203a",w=700,a="middle")=>`<text x="${x}" y="${y}" text-anchor="${a}" font-size="${sz}" font-weight="${w}" fill="${c}">${t}</text>`;
+const FIG={
+machine:{t:"역 표 자판기로 표 사기 (21일 저녁)",
+ steps:["위쪽 노선도(운임표)에서 호텔 쪽 역을 찾고, 그 옆에 적힌 요금을 봐요","화면에서 그 요금 버튼을 눌러요","인원 버튼으로 어른·어린이 수를 골라요 (어린이는 보통 반값)","동전이나 1,000엔 지폐를 넣어요","아래에서 표와 거스름돈을 꺼내요. 개찰구에 표를 넣고, 나올 때 다시 받아요"],
+ svg:`<svg viewBox="0 0 320 230" xmlns="http://www.w3.org/2000/svg"><rect x="20" y="8" width="280" height="62" rx="6" fill="#fff" stroke="#1d3566" stroke-width="2"/><path d="M40 40h240" stroke="#2f8a4a" stroke-width="5"/><path d="M70 20v40" stroke="#e2461f" stroke-width="5"/>${[60,110,160,210,260].map((x,i)=>`<circle cx="${x}" cy="40" r="6" fill="#fff" stroke="#14203a" stroke-width="2"/>${T(x,60,["190","230","★호텔역","290","350"][i],9,i==2?"#e2461f":"#14203a")}`).join("")}${T(160,20,"운임표 (노선도)",10)}${N(30,22,1)}<rect x="40" y="80" width="240" height="140" rx="10" fill="#1d3566"/><rect x="56" y="92" width="150" height="80" rx="6" fill="#e8eef9"/>${[[66,100,"¥190"],[136,100,"¥230"],[66,134,"¥290"],[136,134,"¥350"]].map(([x,y,t],i)=>`<rect x="${x}" y="${y}" width="60" height="26" rx="4" fill="${i==1?"#f5b91e":"#fff"}" stroke="#1d3566"/>${T(x+30,y+17,t,11)}`).join("")}${N(212,110,2)}<rect x="56" y="178" width="70" height="22" rx="4" fill="#fff"/>${T(91,193,"어른 2",10)}<rect x="132" y="178" width="74" height="22" rx="4" fill="#fff"/>${T(169,193,"어린이 2",10)}${N(48,189,3)}<rect x="222" y="94" width="46" height="10" rx="3" fill="#0b1630"/>${T(245,118,"동전",9,"#fff")}<rect x="222" y="128" width="46" height="10" rx="3" fill="#0b1630"/>${T(245,152,"1,000엔",9,"#fff")}${N(274,140,4)}<rect x="222" y="170" width="46" height="34" rx="4" fill="#0b1630"/><rect x="230" y="176" width="30" height="12" fill="#f5b91e"/>${T(245,200,"표·거스름돈",8,"#fff")}${N(274,190,5)}</svg>`},
+plan:{t:"정리권 받는 전략 (무료, 선착순)",
+ steps:["출발 전: <b>대표 1명만</b> 공식 앱 설치하고 로그인까지 해 두기. 4명 다 깔 필요 없어요 (포켓와이파이 든 사람이 좋아요)","입장 전(줄 서는 동안): 앱에 4명 입장권 QR을 미리 등록해 두기. 등록은 입장 전에도 돼요","<mark class='no'>정리권 받기는 입장 후에만 돼요.</mark> 4명 모두 입장 게이트를 통과한 뒤에 받아요","입장하자마자: <mark class='no'>놀이기구보다 정리권 먼저!</mark> <mark class='no'>4명분을 한 번에 받기 (따로 받으면 안 돼요)</mark>. <mark class='no'>하루 1번만 받을 수 있어요</mark>","<mark class='no'>휴대폰 위치 정보를 켜 두기.</mark> 꺼져 있으면 앱이 안 돼요","<mark class='no'>인터넷 필수:</mark> 포켓와이파이를 든 사람이 받거나 그 옆에서","정리권은 대표 폰에만 있어요. 입장 시간엔 4명이 같이 있고, 대표 폰 배터리 챙기기. <mark class='no'>그날 앱을 지우면 정리권이 무효</mark>","마감됐으면 앱에서 추첨권(뽑기)을 확인하고, 오후에 다시 보기"],
+ svg:`<svg viewBox="0 0 320 230" xmlns="http://www.w3.org/2000/svg"><rect width="320" height="230" fill="#e8eef9"/><circle cx="90" cy="115" r="62" fill="#fff" stroke="#1d3566" stroke-width="6"/><path d="M90 115V72M90 115l28 16" stroke="#e2461f" stroke-width="7" stroke-linecap="round"/>${T(90,200,"개장하자마자",13,"#e2461f",800)}<rect x="176" y="40" width="110" height="150" rx="14" fill="#14203a"/><rect x="184" y="56" width="94" height="118" rx="6" fill="#fff"/>${T(231,80,"정리권",13)}${T(231,100,"4명 한 번에",10,"#e2461f")}<rect x="196" y="112" width="70" height="22" rx="5" fill="#f5b91e"/>${T(231,127,"받기",11)}${T(231,160,"무료 · 선착순",10)}</svg>`},
+kiosk:{t:"공항 면세 환급 단말 (23일, 짐 부치기 전)",
+ steps:["간사이공항에 도착하면 체크인 카운터에 가기 전에 면세 단말을 찾아요","여권을 단말에 대고 화면 안내를 따라요","세관에서 물건 확인을 요청하면 면세품을 보여줘요","그다음에 캐리어를 부쳐요. 면세품을 먼저 부치면 확인을 못 받아 환급이 안 될 수 있어요"],
+ svg:`<svg viewBox="0 0 320 230" xmlns="http://www.w3.org/2000/svg"><rect x="40" y="20" width="110" height="190" rx="12" fill="#1d3566"/><rect x="54" y="34" width="82" height="70" rx="6" fill="#e8eef9"/>${T(95,58,"免税",16,"#e2461f",800)}${T(95,78,"Tax-free",10)}${T(95,94,"여권을 대세요",9)}<rect x="56" y="120" width="78" height="36" rx="6" fill="#0b1630"/><rect x="70" y="112" width="50" height="34" rx="3" fill="#7a2230" transform="rotate(-8 95 129)"/>${T(95,133,"PASSPORT",7,"#f5b91e")}${N(30,128,1)}<path d="M160 120h40" stroke="#14203a" stroke-width="3" marker-end="url(#a)"/><defs><marker id="a" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto"><path d="M0 0l8 4-8 4z" fill="#14203a"/></marker></defs><rect x="212" y="70" width="70" height="100" rx="10" fill="#f5b91e"/><rect x="236" y="58" width="22" height="14" rx="4" fill="none" stroke="#14203a" stroke-width="3"/>${T(247,125,"캐리어",11)}${T(247,140,"부치기",11)}${N(292,80,2)}${T(247,195,"그다음에!",12,"#e2461f",800)}</svg>`},
+vjw:{t:"Visit Japan Web QR 보여주기 (20일 도착)",
+ steps:["출발 전에 Visit Japan Web에서 입국 심사·세관 신고 정보를 다 입력하면 QR 코드 1개가 나와요 (입국 심사와 세관에 같이 써요)","가족 3명도 동반 가족으로 등록하면 각자 QR이 생겨요","간사이공항 입국 심사 구역의 기계나 심사대에서 여권과 함께 QR을 보여줘요. 한 사람씩 해요","짐을 찾은 뒤 세관 게이트에서 같은 QR을 다시 찍어요","공항에서 인터넷이 안 될 수 있으니 QR 화면을 캡처해 두세요. QR이 여권을 대신하지는 않으니 여권도 꼭 챙겨요"],
+ svg:`<svg viewBox="0 0 320 230" xmlns="http://www.w3.org/2000/svg"><rect x="40" y="16" width="100" height="200" rx="16" fill="#14203a"/><rect x="48" y="34" width="84" height="164" rx="6" fill="#fff"/>${T(90,56,"입국 심사·세관",9)}${T(90,70,"공통 QR 1개",10,"#e2461f")}<rect x="56" y="82" width="68" height="68" fill="#fff" stroke="#14203a" stroke-width="2"/><path d="M61 87h18v18H61zM101 87h18v18h-18zM61 127h18v18H61zM88 112h8v8h-8zM101 127h8v8h-8zM111 137h8v8h-8zM88 92h6v6h-6zM90 130h6v10h-6z" fill="#14203a"/>${T(90,172,"캡처해 두기",9)}${N(30,116,1)}<rect x="170" y="40" width="120" height="60" rx="8" fill="#1d3566"/>${T(230,66,"입국 심사",12,"#fff")}${T(230,86,"여권 + QR",10,"#f5b91e")}${N(296,40,2)}<path d="M230 104v20" stroke="#14203a" stroke-width="3"/><rect x="170" y="130" width="120" height="60" rx="8" fill="#2f8a4a"/>${T(230,156,"세관 게이트",12,"#fff")}${T(230,176,"같은 QR 찍기",10,"#fff")}${N(296,130,3)}</svg>`},
+battery:{t:"보조배터리 들고 타는 법",
+ steps:["단자에 절연 테이프를 붙이거나, 하나씩 파우치·비닐에 넣어요","캐리어에 넣지 말고 손가방에 넣어 들고 타요","비행기 안에서는 머리 위 선반 말고 좌석 앞주머니나 좌석 아래에 둬요","비행 중에는 충전·사용 금지예요"],
+ svg:`<svg viewBox="0 0 320 230" xmlns="http://www.w3.org/2000/svg"><rect x="24" y="40" width="90" height="56" rx="8" fill="#1d3566"/><rect x="104" y="58" width="16" height="20" rx="2" fill="#f5b91e"/>${T(69,73,"보조배터리",10,"#fff")}${T(112,108,"테이프",9,"#e2461f")}${N(20,36,1)}<rect x="24" y="130" width="90" height="64" rx="10" fill="#e8eef9" stroke="#1d3566" stroke-width="2" stroke-dasharray="5 4"/>${T(69,166,"파우치에 하나씩",10)}<rect x="160" y="20" width="140" height="34" rx="4" fill="#e8eef9" stroke="#14203a" stroke-width="2"/>${T(230,42,"머리 위 선반",11)}<path d="M286 26l-14 22M272 26l14 22" stroke="#e2461f" stroke-width="4"/><path d="M190 80h60v80h-60z" fill="#1d3566"/><path d="M190 160h70v18h-70z" fill="#1d3566"/><rect x="198" y="92" width="44" height="30" rx="4" fill="#f5b91e"/>${T(220,111,"앞주머니",9)}<rect x="196" y="186" width="56" height="22" rx="4" fill="#f5b91e"/>${T(224,201,"좌석 아래",9)}${N(272,110,3)}</svg>`},
+pass:{t:"마리오 구역 정리권 받기 (21일)",
+ steps:["출발 전에 유니버설 스튜디오 재팬 공식 앱을 설치해요","파크에 들어가자마자 앱을 열고 입장권 QR을 등록해요 (4명 모두)","'정리권' 메뉴에서 원하는 입장 시간을 골라요","정해진 시간에 슈퍼 닌텐도 월드 입구에서 앱 화면을 보여줘요"],
+ svg:`<svg viewBox="0 0 320 230" xmlns="http://www.w3.org/2000/svg">${[0,1,2].map(i=>`<rect x="${20+i*100}" y="20" width="80" height="170" rx="12" fill="#14203a"/><rect x="${26+i*100}" y="34" width="68" height="142" rx="5" fill="#fff"/>`).join("")}${T(60,54,"입장권 등록",9)}<rect x="38" y="64" width="44" height="44" fill="#fff" stroke="#14203a" stroke-width="2"/><path d="M42 68h12v12H42zM66 68h12v12H66zM42 92h12v12H42z" fill="#14203a"/>${T(60,128,"4명 모두",9,"#e2461f")}${T(160,54,"정리권",10)}${["10:00","11:00","12:00","13:00"].map((t,i)=>`<rect x="132" y="${64+i*26}" width="56" height="20" rx="4" fill="${i==1?"#f5b91e":"#e8eef9"}"/>${T(160,78+i*26,t,10)}`).join("")}${T(260,54,"입장 시간",10)}<rect x="232" y="64" width="56" height="56" rx="8" fill="#e2461f"/>${T(260,98,"11:00",14,"#fff",800)}${T(260,142,"입구에서",9)}${T(260,156,"보여주기",9)}${N(60,206,2)}${N(160,206,3)}${N(260,206,4)}</svg>`}
+};
+
+const SK=(c1,c2,b)=>`<svg viewBox="0 0 160 110" xmlns="http://www.w3.org/2000/svg"><defs><linearGradient id="g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="${c1}"/><stop offset="1" stop-color="${c2}"/></linearGradient></defs><rect width="160" height="110" fill="url(#g)"/>${b}</svg>`;
+const SC={
+plane:{t:"인천 출발 · 간사이 도착",d:"진에어 LJ355 직항, 1시간 45분. 간사이공항에 내려 입국 심사를 받고 버스로 오사카로 가요.",q:"간사이국제공항",s:SK("#bfe0ff","#eaf4ff",`<path d="M0 92h160v18H0z" fill="#9aa7b8"/><path d="M20 70l50-12 6-20 8 0-4 18 40-10 8 4-46 18 4 10-8 2-8-8-34 8z" fill="#fff" stroke="#1d3566" stroke-width="2"/><circle cx="130" cy="24" r="10" fill="#f5b91e"/>`)},
+shabu:{t:"샤브샤브 정식",d:"얇은 소고기와 채소를 육수에 살짝 익혀 소스에 찍어 먹는 일본식 전골. 3대 특식 중 첫 번째예요.",q:"샤브샤브 정식 일본",s:SK("#fbe9d8","#f6d6b8",`<ellipse cx="80" cy="74" rx="56" ry="20" fill="#5a3b2b"/><ellipse cx="80" cy="66" rx="50" ry="16" fill="#c9a16a"/><path d="M50 64q10-8 20 0t20 0 20 0" stroke="#e05a4a" stroke-width="6" fill="none"/><circle cx="60" cy="70" r="5" fill="#5fae4a"/><circle cx="100" cy="70" r="5" fill="#5fae4a"/><path d="M62 40q4-10 0-18M80 38q4-10 0-18M98 40q4-10 0-18" stroke="#fff" stroke-width="3" fill="none" opacity=".8"/>`)},
+hotel:{t:"호텔 체크인",d:"20·21일은 오사카 프라자 호텔(3성), 22일은 노보텔 나라(4성, 대욕장). 모두 트윈룸이에요.",q:"",s:SK("#1d3566","#33508a",`<rect x="48" y="24" width="64" height="76" fill="#e8eef9"/>${[0,1,2,3].map(r=>[0,1,2].map(c=>`<rect x="${56+c*18}" y="${32+r*16}" width="10" height="9" fill="${(r+c)%2?"#f5b91e":"#9fb2d6"}"/>`).join("")).join("")}<rect x="72" y="88" width="16" height="12" fill="#1d3566"/><circle cx="130" cy="20" r="8" fill="#fff8d0"/>`)},
+park:{t:"유니버설 스튜디오 재팬",d:"영화를 테마로 한 오사카의 대형 놀이공원. 하루 종일 자유롭게 놀아요. 입장권은 포함이에요.",q:"유니버설 스튜디오 재팬",s:SK("#8fd0ff","#dff2ff",`<path d="M0 96h160v14H0z" fill="#7cbf5a"/><path d="M10 96c10-50 30-60 40-30s20 20 30-10 30-30 40 10 20 30 30 30" stroke="#e2461f" stroke-width="4" fill="none"/><path d="M10 96V70M50 96V66M90 96V60M130 96V68" stroke="#1d3566" stroke-width="3"/><circle cx="124" cy="40" r="22" fill="#1d3566"/><path d="M102 40h44M124 18v44M108 26q16 14 32 0M108 54q16-14 32 0" stroke="#8fd0ff" stroke-width="2" fill="none"/>`)},
+bamboo:{t:"아라시야마 · 치쿠린 대숲",d:"하늘까지 곧게 뻗은 대나무 숲길. 노노미야 신사와 이어져 있어 산책하기 좋아요.",q:"아라시야마 치쿠린 대나무숲",s:SK("#cfe8c0","#9cc98a",`${[14,34,54,74,94,114,134,150].map((x,i)=>`<rect x="${x}" y="0" width="${8+i%3*2}" height="110" fill="${i%2?"#3f8a3a":"#57a44a"}"/>${[20,50,80].map(y=>`<rect x="${x}" y="${y+i*3}" width="${8+i%3*2}" height="3" fill="#2d6b2a"/>`).join("")}`).join("")}<path d="M60 110l10-40h20l10 40z" fill="#d9c9a0"/>`)},
+bridge:{t:"토게쯔교",d:"가쓰라강 위에 놓인 긴 나무 다리. 아라시야마를 대표하는 풍경이에요.",q:"토게쯔교 아라시야마",s:SK("#c7e3f5","#e9f5fb",`<path d="M0 50q40-30 80-10t80-10v40H0z" fill="#7aa36a"/><rect x="0" y="80" width="160" height="30" fill="#5b9bc7"/><path d="M0 72h160" stroke="#8a5a3b" stroke-width="5"/>${[10,40,70,100,130].map(x=>`<path d="M${x} 72v18" stroke="#8a5a3b" stroke-width="4"/>`).join("")}`)},
+tofu:{t:"유두부 정식",d:"따뜻한 국물에 두부를 데워 소스에 찍어 먹는 교토 전통 요리. 3대 특식 중 두 번째예요.",q:"유두부 정식 교토",s:SK("#f3ead8","#e6d6b8",`<rect x="30" y="50" width="100" height="40" rx="8" fill="#6b4a32"/><rect x="38" y="46" width="84" height="30" rx="6" fill="#e8e0d0"/><rect x="50" y="52" width="20" height="16" rx="2" fill="#fff"/><rect x="76" y="54" width="20" height="16" rx="2" fill="#fff"/><rect x="100" y="51" width="14" height="14" rx="2" fill="#fff"/><path d="M60 40q4-10 0-18M86 40q4-10 0-18" stroke="#fff" stroke-width="3" fill="none"/>`)},
+temple:{t:"청수사 · 니넨자카 · 산넨자카",d:"절벽 위 나무 기둥 위에 세운 본당으로 유명한 교토 대표 절(세계문화유산). 아래로 옛 거리가 이어져요.",q:"청수사 교토",s:SK("#ffd9b3","#ffeedc",`<path d="M0 110V80q40-20 80-6t80-10v46z" fill="#7aa36a"/><path d="M40 50h80l-10-12H50z" fill="#5a3b2b"/><rect x="50" y="50" width="60" height="18" fill="#c0392b"/>${[52,62,72,82,92,102].map(x=>`<path d="M${x} 68v30" stroke="#8a5a3b" stroke-width="3"/>`).join("")}<path d="M48 70h64M48 82h64" stroke="#8a5a3b" stroke-width="2"/>`)},
+torii:{t:"후시미이나리 신사",d:"주홍색 도리이 수천 개가 터널처럼 이어진 길. 교토에서 가장 유명한 사진 명소예요.",q:"후시미이나리 신사 도리이",s:SK("#2b3a2a","#3e5a3a",`${[0,1,2,3,4].map(i=>{const k=1-i*.17,w=120*k,x=80-w/2,h=100*k,y=110-h;return `<g opacity="${1-i*.12}"><rect x="${x}" y="${y}" width="${w}" height="${10*k}" fill="#e2461f"/><rect x="${x+8*k}" y="${y+16*k}" width="${w-16*k}" height="${6*k}" fill="#e2461f"/><rect x="${x+14*k}" y="${y}" width="${9*k}" height="${h}" fill="#e2461f"/><rect x="${x+w-23*k}" y="${y}" width="${9*k}" height="${h}" fill="#e2461f"/></g>`}).reverse().join("")}`)},
+sushi:{t:"스시+우동 정식",d:"모둠 초밥과 따뜻한 우동을 함께 먹는 정식. 3대 특식 중 세 번째예요.",q:"스시 우동 정식",s:SK("#f3ead8","#e6d6b8",`<rect x="14" y="56" width="80" height="30" rx="4" fill="#5a3b2b"/>${[0,1,2,3].map(i=>`<rect x="${20+i*18}" y="52" width="14" height="10" rx="4" fill="#fff"/><rect x="${20+i*18}" y="46" width="14" height="8" rx="3" fill="${["#e2604a","#f08a5d","#f5b91e","#e2604a"][i]}"/>`).join("")}<ellipse cx="124" cy="70" rx="26" ry="16" fill="#1d3566"/><ellipse cx="124" cy="64" rx="22" ry="9" fill="#d8b36a"/><path d="M108 64q8-6 16 0t16 0" stroke="#fff" stroke-width="2" fill="none"/>`)},
+onsen:{t:"노보텔 나라 · 대욕장(온천)",d:"남탕·여탕이 나뉜 큰 목욕탕. 옷을 다 벗고 들어가고, 탕에 들어가기 전 몸을 먼저 씻어요.",q:"",s:SK("#2b3e66","#4a6aa3",`<path d="M10 110V78h140v32z" fill="#7a5a3a"/><ellipse cx="80" cy="82" rx="64" ry="12" fill="#7cc6e8"/><path d="M50 62q6-12 0-24M80 58q6-12 0-24M110 62q6-12 0-24" stroke="#fff" stroke-width="4" fill="none" opacity=".85"/><circle cx="130" cy="20" r="8" fill="#fff8d0"/>`)},
+lantern:{t:"가스가타이샤",d:"수많은 석등과 청동 등롱이 늘어선 나라의 대표 신사(세계문화유산).",q:"가스가타이샤 나라",s:SK("#2f4a2f","#4b6b3f",`${[20,60,100,140].map(x=>`<rect x="${x-4}" y="70" width="8" height="34" fill="#a8a29a"/><rect x="${x-12}" y="52" width="24" height="18" fill="#b8b2a8"/><rect x="${x-6}" y="56" width="12" height="10" fill="#f5b91e"/><path d="M${x-16} 52l16-12 16 12z" fill="#8f8a82"/>`).join("")}<path d="M0 104h160v6H0z" fill="#6b5a40"/>`)},
+deer:{t:"나라 사슴공원",d:"야생 사슴 1,000마리 넘게 자유롭게 다니는 공원. 사슴 과자(시카센베이)를 직접 줄 수 있어요.",q:"나라 사슴공원",s:SK("#cfe8c0","#a7d08f",`<path d="M0 90h160v20H0z" fill="#8fbf6a"/><ellipse cx="80" cy="66" rx="30" ry="14" fill="#b07a4a"/><circle cx="66" cy="62" r="3" fill="#fff"/><circle cx="80" cy="60" r="3" fill="#fff"/><circle cx="94" cy="63" r="3" fill="#fff"/><path d="M58 76v18M68 78v16M92 78v16M102 76v18" stroke="#8a5a3b" stroke-width="5"/><path d="M106 58l12-20" stroke="#b07a4a" stroke-width="10"/><ellipse cx="122" cy="34" rx="12" ry="8" fill="#b07a4a"/><path d="M118 26l-4-12M126 26l4-12" stroke="#6b4a32" stroke-width="3"/><circle cx="128" cy="32" r="2" fill="#14203a"/><circle cx="36" cy="70" r="8" fill="#f2d9a0" stroke="#c9a16a" stroke-width="2"/>`)},
+castle:{t:"오사카성",d:"웅장한 천수각과 거대한 돌담이 있는 오사카의 상징. 이번 일정은 바깥 구경이고 천수각 안은 포함되지 않아요.",q:"오사카성 천수각",s:SK("#b9dcf5","#e6f3fc",`<path d="M20 110V86h120v24z" fill="#9a9488"/><rect x="50" y="64" width="60" height="22" fill="#fff"/><path d="M42 64h76l-10-10H52z" fill="#2f6b5a"/><rect x="58" y="42" width="44" height="14" fill="#fff"/><path d="M52 42h56l-8-10H60z" fill="#2f6b5a"/><rect x="66" y="22" width="28" height="12" fill="#fff"/><path d="M60 22h40l-8-10H68z" fill="#2f6b5a"/><path d="M76 12l4-6 4 6" fill="#f5b91e"/>`)},
+neon:{t:"도톤보리 · 신사이바시",d:"화려한 네온 간판과 먹거리가 가득한 오사카 최대 번화가. 23일 점심 자유식과 쇼핑을 여기서 해요.",q:"도톤보리 오사카",s:SK("#14203a","#2a2050",`<rect x="0" y="88" width="160" height="22" fill="#1f4a7a"/><path d="M0 92h160" stroke="#ffd1e8" stroke-width="2" opacity=".6"/>${[[8,30,34,58,"#e2461f"],[46,14,30,74,"#f5b91e"],[80,36,36,52,"#ff5fa2"],[120,20,34,68,"#4ad1ff"]].map(([x,y,w,h,c])=>`<rect x="${x}" y="${y}" width="${w}" height="${h}" fill="#0b1630"/><rect x="${x+4}" y="${y+6}" width="${w-8}" height="10" fill="${c}"/><rect x="${x+4}" y="${y+22}" width="${w-8}" height="6" fill="${c}" opacity=".7"/>`).join("")}`)},
+home:{t:"간사이공항 출발 · 인천 도착",d:"진에어 LJ356. 17:35 간사이 출발, 19:45 인천 도착 후 해산해요.",q:"",s:SK("#ffb58a","#ffe0c8",`<path d="M0 92h160v18H0z" fill="#9aa7b8"/><circle cx="40" cy="70" r="18" fill="#ff7a3d" opacity=".8"/><path d="M60 50l50-12 6-20 8 0-4 18 30-8 6 4-36 16 4 10-8 2-8-8-34 8z" fill="#fff" stroke="#1d3566" stroke-width="2"/>`)}
+};
+
+
+const RATE=()=>(+(store.rate||850))/100;
+const kwn=n=>{const w=n*RATE();return "약 "+(w>=10000?Math.round(w/1000)*1000:Math.round(w/100)*100).toLocaleString("ko-KR")+"원"};
+const kw=h=>String(h).replace(/¥([\d,]+)(~?)(?![^<]*<\/small>)/g,(m,n,t)=>`¥${n}${t}<small class="kw">${kwn(+n.replace(/,/g,""))}${t}</small>`).replace(/(?<![\d,¥])(\d{1,3}(?:,\d{3})+|\d{3,})엔(?!당|\s?지폐|을 줘|\s?받|\s?지급|\s?넘는)(?![^<]*<\/small>)/g,(m,n)=>`${n}엔<small class="kw">${kwn(+n.replace(/,/g,""))}</small>`);
+let UID=0;
+const uq=v=>{const n=++UID;return v.replace(/id="g"/g,`id="g${n}"`).replace(/url\(#g\)/g,`url(#g${n})`).replace(/id="a"/g,`id="a${n}"`).replace(/url\(#a\)/g,`url(#a${n})`)};
+const th=(k,id,cls="th")=>{const o=k==="f"?FIG[id]:SC[id];return o?`<button type="button" class="${cls}" data-k="${k}" data-id="${id}" aria-label="${o.t} 크게 보기">${uq(o.svg||o.s)}</button>`:""};
+const fx=h=>kw(h).replace(/\{\{fig:(\w+)\}\}/g,(m,id)=>`<button type="button" class="figc" data-k="f" data-id="${id}"><span class="figi">${uq(FIG[id].svg)}</span><span class="figt"><b>그림으로 보기</b>${FIG[id].t}</span></button>`);
+const $=s=>document.querySelector(s);
+let store={};try{store=JSON.parse(localStorage.getItem("kansai4b")||"{}")}catch(e){}
+const save=()=>{try{localStorage.setItem("kansai4b",JSON.stringify(store))}catch(e){}};
+
+// d-day
+{const n=new Date(),t=new Date(n.getFullYear(),n.getMonth(),n.getDate()),dep=new Date(2026,11,20),diff=Math.round((dep-t)/864e5);
+$("#dday").textContent=diff>0?"D-"+diff:diff===0?"오늘 출발":diff>-4?"여행 "+(1-diff)+"일차":"다녀왔어요";}
+
+// tabs
+const V=["plan","money","pack","info"];
+const show=v=>{document.querySelectorAll("section").forEach(s=>s.classList.toggle("on",s.id===v));document.querySelectorAll(".tab button").forEach(b=>b.setAttribute("aria-selected",b.dataset.v===v));if(location.hash!=="#"+v)history.replaceState(null,"","#"+v)};
+document.querySelectorAll(".tab button").forEach(b=>b.addEventListener("click",()=>{show(b.dataset.v);scrollTo({top:document.querySelector("main").offsetTop-10})}));
+const h0=location.hash.slice(1);if(V.includes(h0))show(h0);
+addEventListener("hashchange",()=>{const k=location.hash.slice(1);if(V.includes(k))show(k)});
+
+// days
+let cur=store.day||0;
+const drawDay=()=>{
+ $("#line").innerHTML=D.map((x,i)=>`<button class="stop" aria-pressed="${i===cur}" data-i="${i}"><i></i><b>${x.s}</b><small>${x.dt}</small></button>`).join("");
+ const x=D[cur];
+ $("#day").innerHTML=`<h3>${x.city}</h3><p class="sub">${x.sub}</p>
+ <ol class="tl">${x.tl.map(t=>`<li><em>${t[0]}</em><div><b>${t[1]}</b>${t[2]?`<span>${kw(t[2])}</span>`:""}</div><div class="ths">${(t[3]||[]).map(k=>th(k[0],k.slice(2))).join("")}</div></li>`).join("")}</ol>
+ <div class="fc${FC[cur]?"":" none"}"><span>${x.dt} 예보</span>${FC[cur]?`<b>${FC[cur][0]}° / ${FC[cur][1]}°</b><i>비 ${FC[cur][2]}%</i>`:`<b>—° / —°</b><i>비 —%</i><small>아직 발표 전 · 17~18일에 채워요</small>`}</div><dl class="kv"><div><dt>옷차림</dt><dd>${x.w}</dd></div><div><dt>숙소</dt><dd>${x.hotel}</dd></div><div><dt>식사</dt><dd>${kw(x.meal)}</dd></div><div><dt>이동</dt><dd>${x.move}</dd></div></dl>
+ <div class="tip"><b>팁</b>${fx(x.tip)}</div>`;
+};
+$("#line").addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;cur=+b.dataset.i;store.day=cur;save();drawDay()});
+drawDay();
+
+// money
+const amt=M.map((m,i)=>store.amt&&store.amt.length===M.length?store.amt[i]:m.y);
+if(store.ppl)$("#ppl").value=store.ppl;if(store.rate)$("#rate").value=store.rate;if(store.shop!=null)$("#shop").value=store.shop;
+const yen=n=>"¥"+Math.round(n).toLocaleString("ko-KR");
+const won=n=>(Math.round(n/1000)*1000).toLocaleString("ko-KR")+"원";
+$("#rows").innerHTML=DAYS.map((d,k)=>`<div class="rc"><div class="rh"><div><h3>${d[0]}</h3><small>${d[1]}</small></div><div class="t"><b id="ds${k}"></b><span id="dw${k}"></span></div></div>${INC[k]?`<div class="inc">이미 포함: ${INC[k]}</div>`:""}${M.map((m,i)=>m.d===k?`<div class="it"><div><b>${m.n}<span class="pill ${m.p}" style="display:inline-block">${m.p==="cash"?"현금":"카드"}</span></b><span>${kw(m.s)}</span></div><div class="yen"><input type="number" min="0" step="100" inputmode="numeric" data-i="${i}" value="${amt[i]}" aria-label="${m.n} 1인 엔화"></div></div>`:"").join("")}</div>`).join("");
+const calc=()=>{
+ const ppl=Math.max(1,+$("#ppl").value||1),rate=(+$("#rate").value||850)/100,shop=Math.max(0,+$("#shop").value||0);
+ document.querySelectorAll("#rows input").forEach(inp=>amt[+inp.dataset.i]=Math.max(0,+inp.value||0));
+ const per=amt.reduce((a,b)=>a+b,0)+shop,cash=amt.reduce((a,b,i)=>a+(M[i].p==="cash"?b:0),0);
+ DAYS.forEach((d,k)=>{const s=amt.reduce((a,b,i)=>a+(M[i].d===k?b:0),0)*ppl+(k===4?shop*ppl:0);$("#ds"+k).textContent=yen(s);$("#dw"+k).textContent=ppl+"명 · 약 "+won(s*rate)});
+ $("#tY").textContent=yen(per*ppl);$("#tW").textContent=ppl+"명 · 약 "+won(per*ppl*rate);
+ $("#tC").textContent=yen(Math.ceil(cash*1.3*ppl/5000)*5000);
+ $("#tK").textContent=yen((per-cash)*ppl);
+ store.amt=amt;store.ppl=ppl;store.rate=$("#rate").value;store.shop=shop;save();
+};
+document.querySelectorAll("#money input").forEach(i=>i.addEventListener("input",calc));
+calc();
+const LV={must:"꼭 필요",good:"있으면 좋음",opt:"선택"};
+$("#pay").innerHTML=PAY.map(p=>`<div class="pv ${p[0]}"><i>${p[0]==="must"?"✓ ":""}${LV[p[0]]}</i><span><b>${p[1]}</b><small>${kw(p[2])}</small></span></div>`).join("");
+
+// packing
+{const m=$("#memo");m.value=store.memo||"";let tm;m.addEventListener("input",()=>{clearTimeout(tm);tm=setTimeout(()=>{store.memo=m.value;save()},300)})}
+const chk=store.chk||{};let k=0;
+let pg=store.pg||0;
+$("#list").innerHTML=P.map((g,gi)=>`<div class="grp${gi===pg?" on":""}" data-g="${gi}"><h3>${g[0]}</h3>${g[1].map(it=>{const id="c"+(k++);return `<div class="ckr"><label class="ck"><input type="checkbox" data-id="${id}" ${chk[id]?"checked":""}><div><b>${it[0]}</b>${it[1]?`<span>${kw(it[1])}</span>`:""}${it[4]?`<em class="must">${kw(it[4])}</em>`:""}</div></label>${it[2]?`<a class="go" href="${it[2]}" target="_blank" rel="noopener">열기</a>`:""}${it[3]?`<details class="how"><summary>왜 하나요? 어떻게 하나요?</summary><div>${fx(it[3])}</div></details>`:""}</div>`}).join("")}</div>`).join("");
+const drawSub=()=>{$("#sub").innerHTML=P.map((g,gi)=>{const ins=document.querySelectorAll(`.grp[data-g="${gi}"] input`),on=[...ins].filter(x=>x.checked).length;const dn=on===ins.length;return `<button role="tab" aria-selected="${gi===pg}" data-g="${gi}" class="${dn?"done":""}">${dn?"✓ ":""}${g[0]}<small>${dn?"완료":on+"/"+ins.length}</small></button>`}).join("")};
+$("#sub").addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;pg=+b.dataset.g;store.pg=pg;save();document.querySelectorAll(".grp").forEach(x=>x.classList.toggle("on",+x.dataset.g===pg));drawSub()});
+const prog=()=>drawSub();
+$("#list").addEventListener("click",e=>{const t=e.target.closest(".itabs button");if(!t)return;const h=t.closest(".how");h.querySelectorAll(".itabs button").forEach(x=>x.setAttribute("aria-selected",x===t));h.querySelectorAll(".ip").forEach(x=>x.classList.toggle("on",x.dataset.p===t.dataset.t))});
+$("#list").addEventListener("change",e=>{chk[e.target.dataset.id]=e.target.checked;store.chk=chk;save();prog()});
+$("#reset").addEventListener("click",()=>{document.querySelectorAll("#list input").forEach(x=>{x.checked=false;chk[x.dataset.id]=false});store.chk=chk;save();prog()});
+prog();
+
+let it=store.it||0;
+const ui={y:"✓",n:"✕",i:"!",x:"–"};
+const drawInfo=()=>{
+ $("#isub").innerHTML=IT.map((g,gi)=>`<button role="tab" aria-selected="${gi===it}" data-g="${gi}">${g.t}</button>`).join("");
+ $("#infoList").innerHTML=IT[it].c.map(c=>`<div class="icard"><div class="ih"><i><svg viewBox="0 0 24 24">${IC[c.ic]}</svg></i><h3>${c.h}</h3></div>${c.big?`<div class="big2">${c.big.map(b=>`<div><small>${b[0]}</small><b>${b[1]}</b>${/¥/.test(b[1])?`<small class="kw2">${kwn(+b[1].replace(/[^\d]/g,""))}${b[1].includes("부터")?"부터":""}</small>`:""}</div>`).join("")}</div>`:""}${c.fc?`<div class="fcl">${["20일 일 · 도착","21일 월 · 유니버설","22일 화 · 교토·나라","23일 수 · 귀국"].map((d,i)=>`<div class="${i===1?"hot":""}"><span>${d}</span><b>${FC[i]?`${FC[i][0]}° / ${FC[i][1]}°`:"—° / —°"}</b><i>${FC[i]?`비 ${FC[i][2]}%`:"비 —%"}</i></div>`).join("")}</div><p class="note" style="margin:8px 0 0">${FC.some(Boolean)?"":"아직 발표 전이에요. 17~18일에 채워요."}</p>`:""}${c.tiles?`<div class="tiles">${c.tiles.map(t=>`<div class="tile"><svg viewBox="0 0 24 24">${IC[t[0]]}</svg><small>${t[1]}</small><b>${t[2]}</b><span>${kw(t[3])}</span></div>`).join("")}</div>`:""}${c.split?`<div class="split2">${c.split.map((g,gi)=>`<div class="col ${gi?"no":"yes"}"><h4>${gi?"✕":"✓"} ${g[0]}</h4>${g[1].map(x=>`<p>${kw(x)}</p>`).join("")}</div>`).join("")}</div>`:""}${c.pay?`<div class="payb"><div><small>${c.pay[0]}</small><span>${c.pay[2]}</span></div><b>${c.pay[1]}<small class="kw3">${kwn(+c.pay[1].replace(/[^\d]/g,""))}</small></b></div>`:""}${(c.r||[]).map(r=>`<div class="ir${r[0]==="x"?" fade":""}"><u class="${r[0]}">${ui[r[0]]}</u><div><b>${kw(r[1])}</b>${r[2]?`<span>${fx(r[2])}</span>`:""}</div></div>`).join("")}</div>`).join("");
+};
+$("#isub").addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;it=+b.dataset.g;store.it=it;save();drawInfo()});
+drawInfo();
+const lb=$("#lb");let lbLast=null;
+const openLB=(k,id,btn)=>{const o=k==="f"?FIG[id]:SC[id];if(!o)return;lbLast=btn;$("#lbi").innerHTML=uq(o.svg||o.s);$("#lbt").textContent=o.t;
+ $("#lbd").innerHTML=(o.d?`<p>${o.d}</p>`:"")+(o.steps?`<ol>${o.steps.map(x=>`<li>${x}</li>`).join("")}</ol>`:"")+(o.q?`<a class="lbl" href="https://www.google.com/search?tbm=isch&q=${encodeURIComponent(o.q)}" target="_blank" rel="noopener">실제 사진 보기</a>`:"");
+ lb.hidden=false;$("#lbc").focus()};
+const closeLB=()=>{lb.hidden=true;if(lbLast)lbLast.focus()};
+document.addEventListener("click",e=>{const b=e.target.closest(".th,.figc");if(b){e.preventDefault();openLB(b.dataset.k,b.dataset.id,b);return}if(e.target===lb)closeLB()});
+$("#lbc").addEventListener("click",closeLB);
+addEventListener("keydown",e=>{if(e.key==="Escape"&&!lb.hidden)closeLB()});
+
+}
+</script>
+</body>
+</html>
